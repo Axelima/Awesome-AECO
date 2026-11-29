@@ -26,9 +26,30 @@ The brand reads like a drafting table: blueprint-blue sheets, a red drafting com
 
 **Type:** Archivo 800–900 (display, uppercase wordmark), Inter (body), JetBrains Mono (labels, tags, stats). Logo and social-card text is converted to outlines, so the SVGs need no fonts installed.
 
-**Shape:** 3px black outlines, hard offset shadows (no blur), 4–8px corners.
+**Shape:** 3px black outlines on cards, buttons and panels (2px on chips, inputs and small labels), hard offset shadows (no blur), 4–8px corners. In dark mode the outlines are Slate and the shadows are Blueprint Blue Deep, because black does not show on navy.
 
 The same tokens ship as CSS in the website repository (`design-system/tokens.css`).
+
+### Supporting UI tokens (website)
+
+These support the palette in the website UI. They are not logo or marketing colors.
+
+| Token | Light | Dark | Role |
+| --- | --- | --- | --- |
+| `--bg-paper` | `#FFFFFF` | `#13233D` | Cards and panels |
+| `--bg-surface` | `#F4F8FC` | `#182C4B` | Subtle filled areas |
+| `--ink-primary` | `#111111` | `#F5F7FA` | Body text |
+| `--ink-muted` | `#4A4A4A` | `#B6C2D4` | Secondary text |
+| `--accent-hover` | `#0D47A1` | `#81D4FA` | Link hover |
+| `--border-color` | `#111111` | `#8EA3C4` (Slate) | Outlines |
+| `--divider` | `#D6DDE6` | `#243B5E` | Hairline dividers |
+| `--verified` | `#15803D` | `#4ADE80` | Verified status text |
+| `--warn` | `#B45309` | `#FBBF24` | Warning status text |
+| `--sponsor-tint` | `#FFF8D6` | `#2B2A17` | Background of labeled sponsor blocks |
+| `--maker-yellow-deep` | `#F2B800` | `#F2B800` | Yellow hover state |
+| `--signal-red-deep` | `#C62828` | `#C62828` | Red hover state |
+| `--code-bg` | `#111111` | `#050B16` | Code blocks |
+| `--scrollbar-track` | `#E4E4E4` | `#0C1729` | Scrollbar track |
 
 ---
 
