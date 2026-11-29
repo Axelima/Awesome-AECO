@@ -1045,6 +1045,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free, open-source PDF drawing markup in the browser: revision clouds, callouts and stamps, length, area and count take-off at the sheet scale, and revision compare. Files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/planmark/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/redline)*
 
+- **HVAC Sizing Tools**
+  Free US screening calculators for heat pump and mini-split size, airflow, duct diameter, water heater first-hour rating and replacement cost ranges, each showing the formula with the entered values. Results are planning estimates, not a Manual J load calculation.
+  *Website: [hvac-calculators.vercel.app](https://hvac-calculators.vercel.app/)*
+
 ## FAQ
 
 ### What is AECO?
