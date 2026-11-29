@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:07:40Z",
+  "generated_at": "2026-11-29T21:15:38Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
     "total_entries": 244,
     "categories": 15,
-    "github_repos": 221,
-    "enriched_repos": 221,
+    "github_repos": 219,
+    "enriched_repos": 219,
     "archived_repos": 0,
     "fetch_errors": 0
   },
@@ -44,7 +44,7 @@
         "full_name": "IfcOpenShell/IfcOpenShell",
         "stars": 3009,
         "forks": 1024,
-        "open_issues": 2164,
+        "open_issues": 2165,
         "language": "C++",
         "license": "LGPL-3.0",
         "topics": [],
@@ -612,7 +612,7 @@
         "full_name": "LTplus-AG/ifc-lite",
         "stars": 492,
         "forks": 133,
-        "open_issues": 33,
+        "open_issues": 32,
         "language": "TypeScript",
         "license": "MPL-2.0",
         "topics": [
@@ -631,7 +631,7 @@
           "webgpu"
         ],
         "archived": false,
-        "pushed_at": "2026-11-29T20:53:57Z",
+        "pushed_at": "2026-11-29T21:15:17Z",
         "default_branch": "main",
         "homepage": "https://ifclite.dev",
         "error": null,
@@ -1529,7 +1529,7 @@
       "tags": [],
       "github": {
         "full_name": "openscad/openscad",
-        "stars": 10761,
+        "stars": 10762,
         "forks": 1797,
         "open_issues": 833,
         "language": "C++",
@@ -1557,7 +1557,7 @@
         "homepage": "https://www.openscad.org",
         "error": null,
         "stars_prev": 10761,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "is_new": false
     },
@@ -5238,7 +5238,7 @@
           "raspberry-pi"
         ],
         "archived": false,
-        "pushed_at": "2026-11-29T20:46:01Z",
+        "pushed_at": "2026-11-29T21:10:12Z",
         "default_branch": "dev",
         "homepage": "https://www.home-assistant.io",
         "error": null,
@@ -8249,8 +8249,8 @@
       "category": "Project Management",
       "description": "Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, a DCMA 14-point style check and a compare of two updates. Files are not uploaded.",
       "website": "https://vynoriq.com/tools/xer-viewer/",
-      "github_url": "https://github.com/vynoriq/free-tools",
-      "github_repo": "vynoriq/free-tools",
+      "github_url": "https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/xer-viewer",
+      "github_repo": null,
       "tags": [],
       "github": {
         "full_name": "vynoriq/free-tools",
@@ -8276,7 +8276,7 @@
         "stars_prev": null,
         "stars_delta": null
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bidwright",
@@ -8625,8 +8625,8 @@
       "category": "Cost Estimation & Quantity Takeoff",
       "description": "Free, open-source PDF drawing markup in the browser: revision clouds, callouts and stamps, length, area and count take-off at the sheet scale, and revision compare. Files are not uploaded.",
       "website": "https://vynoriq.com/tools/planmark/",
-      "github_url": "https://github.com/vynoriq/free-tools",
-      "github_repo": "vynoriq/free-tools",
+      "github_url": "https://github.com/vynoriq/free-tools/tree/HEAD/redline",
+      "github_repo": null,
       "tags": [
         "Cost/BOQ"
       ],
