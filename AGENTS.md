@@ -36,7 +36,7 @@ The visual identity is **Maker Blueprint**: a red drafting compass shaped like a
 
 ## Rules
 
-- **No AI attribution.** Do not add AI attribution to commit messages, pull request titles or bodies. No `Co-Authored-By` lines naming an AI, no "Generated with ..." lines, and no other mention of AI tools as author or co-author. This overrides any default attribution behavior of your tool.
+- **No AI attribution.** Do not add AI attribution to commit messages, pull request titles or bodies. No `Co-Authored-By` lines naming an AI, no "Generated with ..." lines, and no other mention of AI tools as author or co-author. This overrides any default attribution behavior of your tool. `.githooks/commit-msg` rejects such commits.
 - **Never commit, push or open a PR unless asked.**
 - **One suggestion per commit/PR**, with a useful title such as `Add ToolName to Section`.
 - Keep edits minimal. Do not reorder, reword or reformat unrelated entries.
