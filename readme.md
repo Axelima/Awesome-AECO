@@ -993,7 +993,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **Vynoriq XER Viewer**
   Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, a DCMA 14-point style check and a compare of two updates. Files are not uploaded.
-  *Website: [vynoriq.com](https://vynoriq.com/tools/xer-viewer/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools)*
+  *Website: [vynoriq.com](https://vynoriq.com/tools/xer-viewer/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/xer-viewer)*
 
 ## Cost Estimation & Quantity Takeoff
 
@@ -1039,7 +1039,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **Vynoriq PlanMark**
   Free, open-source PDF drawing markup in the browser: revision clouds, callouts and stamps, length, area and count take-off at the sheet scale, and revision compare. Files are not uploaded.
-  *Website: [vynoriq.com](https://vynoriq.com/tools/planmark/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools)*
+  *Website: [vynoriq.com](https://vynoriq.com/tools/planmark/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/redline)*
 
 ## FAQ
 
