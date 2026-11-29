@@ -631,6 +631,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Modular browser and CLI toolkit for creating parametric 2D and 3D CAD designs in JavaScript, with DXF, STL, and OBJ export.
   *Website: [openjscad.xyz](https://openjscad.xyz/) · GitHub: [jscad/OpenJSCAD.org](https://github.com/jscad/OpenJSCAD.org)*
 
+- **MCP4Rhino**
+  Open-source Model Context Protocol plugin for Rhino 8 on Windows and macOS that lets AI assistants such as Claude and Cursor create, edit and inspect models, build Grasshopper definitions, and run clash and preliminary code pre-checks.
+  *Website: [mcp4rhino.mintlify.app](https://mcp4rhino.mintlify.app/) · GitHub: [isque03/mcp4rhino](https://github.com/isque03/mcp4rhino)*
+
 ## IoT & Smart Buildings
 
 - **Home Assistant**
