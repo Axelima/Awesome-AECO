@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:06:49Z",
+  "generated_at": "2026-11-29T21:07:40Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 243,
+    "total_entries": 244,
     "categories": 15,
-    "github_repos": 220,
-    "enriched_repos": 220,
+    "github_repos": 221,
+    "enriched_repos": 221,
     "archived_repos": 0,
     "fetch_errors": 0
   },
@@ -2171,8 +2171,8 @@
         "default_branch": "main",
         "homepage": "https://rodeo.build",
         "error": null,
-        "stars_prev": 39,
-        "stars_delta": 1
+        "stars_prev": 40,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -8244,6 +8244,41 @@
       "is_new": false
     },
     {
+      "id": "vynoriq-xer-viewer",
+      "name": "Vynoriq XER Viewer",
+      "category": "Project Management",
+      "description": "Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, a DCMA 14-point style check and a compare of two updates. Files are not uploaded.",
+      "website": "https://vynoriq.com/tools/xer-viewer/",
+      "github_url": "https://github.com/vynoriq/free-tools",
+      "github_repo": "vynoriq/free-tools",
+      "tags": [],
+      "github": {
+        "full_name": "vynoriq/free-tools",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "TypeScript",
+        "license": "MIT",
+        "topics": [
+          "background-removal",
+          "browser-tools",
+          "construction",
+          "pdf-tools",
+          "primavera-p6",
+          "typescript",
+          "urdu"
+        ],
+        "archived": false,
+        "pushed_at": "2026-11-29T19:29:51Z",
+        "default_branch": "main",
+        "homepage": "https://vynoriq.com/tools/",
+        "error": null,
+        "stars_prev": null,
+        "stars_delta": null
+      },
+      "is_new": true
+    },
+    {
       "id": "bidwright",
       "name": "BidWright",
       "category": "Cost Estimation & Quantity Takeoff",
@@ -8616,10 +8651,10 @@
         "default_branch": "main",
         "homepage": "https://vynoriq.com/tools/",
         "error": null,
-        "stars_prev": null,
-        "stars_delta": null
+        "stars_prev": 1,
+        "stars_delta": 0
       },
-      "is_new": true
+      "is_new": false
     }
   ]
 }
