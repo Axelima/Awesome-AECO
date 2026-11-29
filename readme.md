@@ -299,6 +299,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   WebAssembly NURBS and B-Rep CAD kernel based on SMLib for JavaScript, Node.js, and Python applications.
   *Website: [smlibpy.classcad.ch](https://smlibpy.classcad.ch/) · GitHub: [awv-informatik/smlibpy](https://github.com/awv-informatik/smlibpy)*
 
+- **TrueDraft CAD**
+  Open-source 2D architectural floor plan editor that runs in the browser, with DXF import, automatic room detection and a live 3D cutaway view. Exports to-scale vector PDF drawings, layered DXF R12 files, OBJ meshes and material takeoff schedules.
+  *Website: [truedraftcad.com](https://www.truedraftcad.com/) · GitHub: [truedraftcad/truedraft-cad](https://github.com/truedraftcad/truedraft-cad)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
