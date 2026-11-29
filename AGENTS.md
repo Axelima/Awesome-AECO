@@ -21,6 +21,8 @@ A curated [awesome list](https://github.com/sindresorhus/awesome) of resources f
 | `.github/` | Issue forms, pull request templates, Copilot instructions, linting, link-check, suggestion-to-PR, catalog enrichment, and website rebuild workflows |
 | `.gitattributes` | `readme.md` uses `merge=union` so parallel entry additions merge cleanly |
 
+Locally all Awesome AECO repos sit side by side under one folder (`~/coding/awesome-aeco/`): this repo, `awesome-aeco.github.io`, `awesome-aeco-mcp`, `.github` and the **private** `hq` repo. Business and scaling plans and social media drafts live in `hq`, not here; never copy their content into this public repo. `plans/` stays in `.gitignore` as a guard.
+
 ## Brand kit ("Maker Blueprint", adopted November 2026)
 
 The visual identity is **Maker Blueprint**: a red drafting compass shaped like an "A" over a blueprint-blue sheet, a stacked `AWESOME / AECO` wordmark in black Archivo Black-weight type with a maker-yellow offset shadow, thick black outlines, hard offset shadows and a light drafting grid. It replaced the earlier navy/cyan isometric-cube identity.
