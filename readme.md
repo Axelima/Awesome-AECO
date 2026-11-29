@@ -987,6 +987,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Resource planning and scheduling software for construction projects.
   *GitHub: [LibrePlan/libreplan](https://github.com/LibrePlan/libreplan)*
 
+- **SiteView360**
+  Desktop app for macOS and Windows that turns a site walk filmed with a 360 camera or a phone, plus a GPX track, into a Street View-style tour on a map, used for pre-construction condition records and progress documentation. Runs locally without uploading anything, shares tours on the local network or as an HTML export, and has a free edition with an optional one-time paid Pro license.
+  *Website: [anleggtech.no](https://www.anleggtech.no/en/siteview360)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
