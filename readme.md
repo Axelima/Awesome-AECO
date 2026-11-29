@@ -991,6 +991,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Desktop app for macOS and Windows that turns a site walk filmed with a 360 camera or a phone, plus a GPX track, into a Street View-style tour on a map, used for pre-construction condition records and progress documentation. Runs locally without uploading anything, shares tours on the local network or as an HTML export, and has a free edition with an optional one-time paid Pro license.
   *Website: [anleggtech.no](https://www.anleggtech.no/en/siteview360)*
 
+- **Vynoriq XER Viewer**
+  Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, a DCMA 14-point style check and a compare of two updates. Files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/xer-viewer/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
