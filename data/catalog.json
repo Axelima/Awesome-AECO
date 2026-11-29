@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:15:38Z",
+  "generated_at": "2026-11-29T21:23:26Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 244,
+    "total_entries": 246,
     "categories": 15,
-    "github_repos": 219,
-    "enriched_repos": 219,
+    "github_repos": 220,
+    "enriched_repos": 220,
     "archived_repos": 0,
     "fetch_errors": 0
   },
@@ -612,7 +612,7 @@
         "full_name": "LTplus-AG/ifc-lite",
         "stars": 492,
         "forks": 133,
-        "open_issues": 32,
+        "open_issues": 31,
         "language": "TypeScript",
         "license": "MPL-2.0",
         "topics": [
@@ -1419,7 +1419,7 @@
         "full_name": "FreeCAD/FreeCAD",
         "stars": 35875,
         "forks": 6493,
-        "open_issues": 4094,
+        "open_issues": 4093,
         "language": "C++",
         "license": "LGPL-2.1",
         "topics": [
@@ -1531,7 +1531,7 @@
         "full_name": "openscad/openscad",
         "stars": 10762,
         "forks": 1797,
-        "open_issues": 833,
+        "open_issues": 834,
         "language": "C++",
         "license": null,
         "topics": [
@@ -1556,8 +1556,8 @@
         "default_branch": "master",
         "homepage": "https://www.openscad.org",
         "error": null,
-        "stars_prev": 10761,
-        "stars_delta": 1
+        "stars_prev": 10762,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1831,7 +1831,7 @@
       ],
       "github": {
         "full_name": "pascalorg/editor",
-        "stars": 25884,
+        "stars": 25885,
         "forks": 3232,
         "open_issues": 68,
         "language": "TypeScript",
@@ -1864,7 +1864,7 @@
         "homepage": "https://editor.pascal.app",
         "error": null,
         "stars_prev": 25884,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "is_new": false
     },
@@ -1884,7 +1884,7 @@
         "full_name": "HakanSeven12/OpenCADStudio",
         "stars": 4341,
         "forks": 549,
-        "open_issues": 60,
+        "open_issues": 59,
         "language": "Rust",
         "license": "GPL-3.0",
         "topics": [
@@ -1910,7 +1910,7 @@
           "rust"
         ],
         "archived": false,
-        "pushed_at": "2026-11-29T21:03:02Z",
+        "pushed_at": "2026-11-29T21:21:28Z",
         "default_branch": "main",
         "homepage": null,
         "error": null,
@@ -2425,6 +2425,48 @@
       "is_new": false
     },
     {
+      "id": "truedraft-cad",
+      "name": "TrueDraft CAD",
+      "category": "CAD (Computer-Aided Design)",
+      "description": "Open-source 2D architectural floor plan editor that runs in the browser, with DXF import, automatic room detection and a live 3D cutaway view. Exports to-scale vector PDF drawings, layered DXF R12 files, OBJ meshes and material takeoff schedules.",
+      "website": "https://www.truedraftcad.com/",
+      "github_url": "https://github.com/truedraftcad/truedraft-cad",
+      "github_repo": "truedraftcad/truedraft-cad",
+      "tags": [
+        "DWG/DXF",
+        "Cost/BOQ",
+        "CAD"
+      ],
+      "github": {
+        "full_name": "truedraftcad/truedraft-cad",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Svelte",
+        "license": "AGPL-3.0",
+        "topics": [
+          "3d",
+          "agpl-3-0",
+          "architecture",
+          "blueprint",
+          "cad",
+          "dxf",
+          "floor-plan",
+          "open-source",
+          "sveltekit",
+          "threejs"
+        ],
+        "archived": false,
+        "pushed_at": "2026-11-29T14:30:05Z",
+        "default_branch": "main",
+        "homepage": "https://www.truedraftcad.com",
+        "error": null,
+        "stars_prev": null,
+        "stars_delta": null
+      },
+      "is_new": true
+    },
+    {
       "id": "pyrevit",
       "name": "pyRevit",
       "category": "Revit Plugins & Extensions",
@@ -2437,7 +2479,7 @@
       ],
       "github": {
         "full_name": "pyrevitlabs/pyRevit",
-        "stars": 2089,
+        "stars": 2090,
         "forks": 515,
         "open_issues": 71,
         "language": "Python",
@@ -2458,7 +2500,7 @@
         "homepage": "https://www.pyrevitlabs.io",
         "error": null,
         "stars_prev": 2089,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "is_new": false
     },
@@ -5224,7 +5266,7 @@
         "full_name": "home-assistant/core",
         "stars": 92532,
         "forks": 39387,
-        "open_issues": 3860,
+        "open_issues": 3861,
         "language": "Python",
         "license": "Apache-2.0",
         "topics": [
@@ -5238,7 +5280,7 @@
           "raspberry-pi"
         ],
         "archived": false,
-        "pushed_at": "2026-11-29T21:10:12Z",
+        "pushed_at": "2026-11-29T21:16:46Z",
         "default_branch": "dev",
         "homepage": "https://www.home-assistant.io",
         "error": null,
@@ -5607,7 +5649,7 @@
           "standard"
         ],
         "archived": false,
-        "pushed_at": "2026-11-29T20:22:59Z",
+        "pushed_at": "2026-11-29T21:22:42Z",
         "default_branch": "master",
         "homepage": "https://buildwithmatter.com",
         "error": null,
@@ -7277,7 +7319,7 @@
       ],
       "github": {
         "full_name": "domlysz/BlenderGIS",
-        "stars": 9707,
+        "stars": 9708,
         "forks": 1543,
         "open_issues": 324,
         "language": "Python",
@@ -7309,7 +7351,7 @@
         "homepage": null,
         "error": null,
         "stars_prev": 9707,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "is_new": false
     },
@@ -8655,6 +8697,21 @@
         "stars_delta": 0
       },
       "is_new": false
+    },
+    {
+      "id": "hvac-sizing-tools",
+      "name": "HVAC Sizing Tools",
+      "category": "Cost Estimation & Quantity Takeoff",
+      "description": "Free US screening calculators for heat pump and mini-split size, airflow, duct diameter, water heater first-hour rating and replacement cost ranges, each showing the formula with the entered values. Results are planning estimates, not a Manual J load calculation.",
+      "website": "https://hvac-calculators.vercel.app/",
+      "github_url": null,
+      "github_repo": null,
+      "tags": [
+        "Energy",
+        "Cost/BOQ"
+      ],
+      "github": null,
+      "is_new": true
     }
   ]
 }
