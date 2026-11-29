@@ -1033,6 +1033,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Web tool that prices an uploaded bill of quantities (Excel or PDF) line by line for the Saudi market and returns a priced workbook; rates without a library price are marked as preliminary estimates. Arabic and English, with a free tier.
   *Website: [alsaba.cloud](https://alsaba.cloud/en/boq)*
 
+- **Vynoriq PlanMark**
+  Free, open-source PDF drawing markup in the browser: revision clouds, callouts and stamps, length, area and count take-off at the sheet scale, and revision compare. Files are not uploaded.
+  *Website: [vynoriq.com](https://vynoriq.com/tools/planmark/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools)*
+
 ## FAQ
 
 ### What is AECO?
