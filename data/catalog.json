@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:04:52Z",
+  "generated_at": "2026-11-29T21:06:21Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 241,
+    "total_entries": 242,
     "categories": 15,
     "github_repos": 219,
     "enriched_repos": 219,
@@ -53,8 +53,8 @@
         "default_branch": "v0.9.0",
         "homepage": null,
         "error": null,
-        "stars_prev": 2997,
-        "stars_delta": 12
+        "stars_prev": 3009,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -133,8 +133,8 @@
         "default_branch": "master",
         "homepage": null,
         "error": null,
-        "stars_prev": 1777,
-        "stars_delta": 3
+        "stars_prev": 1780,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -170,8 +170,8 @@
         "default_branch": "main",
         "homepage": "https://thatopen.github.io/engine_web-ifc/demo",
         "error": null,
-        "stars_prev": 1105,
-        "stars_delta": 3
+        "stars_prev": 1108,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -197,8 +197,8 @@
         "default_branch": "main",
         "homepage": "https://docs.thatopen.com/",
         "error": null,
-        "stars_prev": 234,
-        "stars_delta": 1
+        "stars_prev": 235,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -322,8 +322,8 @@
         "default_branch": "master",
         "homepage": "https://www.autodesk.com/developer-network/platform-technologies/revit",
         "error": null,
-        "stars_prev": 177,
-        "stars_delta": 1
+        "stars_prev": 178,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -589,8 +589,8 @@
         "default_branch": "master",
         "homepage": "https://xeokit.io",
         "error": null,
-        "stars_prev": 967,
-        "stars_delta": 3
+        "stars_prev": 970,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -635,8 +635,8 @@
         "default_branch": "main",
         "homepage": "https://ifclite.dev",
         "error": null,
-        "stars_prev": 488,
-        "stars_delta": 4
+        "stars_prev": 492,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -733,8 +733,8 @@
         "default_branch": "main",
         "homepage": "https://massing.build",
         "error": null,
-        "stars_prev": 139,
-        "stars_delta": 1
+        "stars_prev": 140,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -825,8 +825,8 @@
         "default_branch": "main",
         "homepage": "https://openskp.com",
         "error": null,
-        "stars_prev": 211,
-        "stars_delta": 2
+        "stars_prev": 213,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -857,8 +857,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 45,
-        "stars_delta": 1
+        "stars_prev": 46,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1034,8 +1034,8 @@
         "default_branch": "main",
         "homepage": "https://bimopenschema.com",
         "error": null,
-        "stars_prev": 57,
-        "stars_delta": 1
+        "stars_prev": 58,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1099,8 +1099,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 762,
-        "stars_delta": 5
+        "stars_prev": 767,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1196,8 +1196,8 @@
         "default_branch": "development",
         "homepage": "https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/",
         "error": null,
-        "stars_prev": 333,
-        "stars_delta": 1
+        "stars_prev": 334,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1395,8 +1395,8 @@
         "default_branch": "main",
         "homepage": "https://bim.jouledown.com",
         "error": null,
-        "stars_prev": 18,
-        "stars_delta": 1
+        "stars_prev": 19,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1445,8 +1445,8 @@
         "default_branch": "main",
         "homepage": "https://www.freecad.org",
         "error": null,
-        "stars_prev": 35789,
-        "stars_delta": 86
+        "stars_prev": 35875,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1482,8 +1482,8 @@
         "default_branch": "master",
         "homepage": "http://librecad.org/",
         "error": null,
-        "stars_prev": 6643,
-        "stars_delta": 1
+        "stars_prev": 6644,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1513,8 +1513,8 @@
         "default_branch": "main",
         "homepage": "https://brlcad.org",
         "error": null,
-        "stars_prev": 1046,
-        "stars_delta": 1
+        "stars_prev": 1047,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1556,8 +1556,8 @@
         "default_branch": "master",
         "homepage": "https://www.openscad.org",
         "error": null,
-        "stars_prev": 10746,
-        "stars_delta": 15
+        "stars_prev": 10761,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1589,8 +1589,8 @@
         "default_branch": "master",
         "homepage": "http://solvespace.com/",
         "error": null,
-        "stars_prev": 4272,
-        "stars_delta": 4
+        "stars_prev": 4276,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1631,8 +1631,8 @@
         "default_branch": "master",
         "homepage": "https://cadquery.org",
         "error": null,
-        "stars_prev": 6173,
-        "stars_delta": 15
+        "stars_prev": 6188,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1682,8 +1682,8 @@
         "default_branch": "main",
         "homepage": "https://archlang.uk/",
         "error": null,
-        "stars_prev": 92,
-        "stars_delta": 4
+        "stars_prev": 96,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1772,8 +1772,8 @@
         "default_branch": "master",
         "homepage": "https://occt3d.com",
         "error": null,
-        "stars_prev": 3211,
-        "stars_delta": 14
+        "stars_prev": 3225,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1810,8 +1810,8 @@
         "default_branch": "9.x",
         "homepage": null,
         "error": null,
-        "stars_prev": 776,
-        "stars_delta": 1
+        "stars_prev": 777,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1831,7 +1831,7 @@
       ],
       "github": {
         "full_name": "pascalorg/editor",
-        "stars": 25883,
+        "stars": 25884,
         "forks": 3232,
         "open_issues": 68,
         "language": "TypeScript",
@@ -1863,8 +1863,8 @@
         "default_branch": "main",
         "homepage": "https://editor.pascal.app",
         "error": null,
-        "stars_prev": 25760,
-        "stars_delta": 123
+        "stars_prev": 25883,
+        "stars_delta": 1
       },
       "is_new": false
     },
@@ -1914,8 +1914,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 4274,
-        "stars_delta": 67
+        "stars_prev": 4341,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1947,8 +1947,8 @@
         "default_branch": "master",
         "homepage": "https://savannah.gnu.org/projects/libredwg/",
         "error": null,
-        "stars_prev": 1686,
-        "stars_delta": 3
+        "stars_prev": 1689,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -1987,8 +1987,8 @@
         "default_branch": "master",
         "homepage": null,
         "error": null,
-        "stars_prev": 944,
-        "stars_delta": 2
+        "stars_prev": 946,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2026,8 +2026,8 @@
         "default_branch": "master",
         "homepage": "https://qcad.org",
         "error": null,
-        "stars_prev": 1942,
-        "stars_delta": 1
+        "stars_prev": 1943,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2076,8 +2076,8 @@
         "default_branch": "main",
         "homepage": "https://app.homedesignsai.pro",
         "error": null,
-        "stars_prev": 416,
-        "stars_delta": 4
+        "stars_prev": 420,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2128,8 +2128,8 @@
         "default_branch": "master",
         "homepage": "https://3dviewer.net",
         "error": null,
-        "stars_prev": 3776,
-        "stars_delta": 3
+        "stars_prev": 3779,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2171,8 +2171,8 @@
         "default_branch": "main",
         "homepage": "https://rodeo.build",
         "error": null,
-        "stars_prev": 37,
-        "stars_delta": 2
+        "stars_prev": 39,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2254,8 +2254,8 @@
         "default_branch": "main",
         "homepage": "https://mlightcad.com/cad-viewer/",
         "error": null,
-        "stars_prev": 1285,
-        "stars_delta": 4
+        "stars_prev": 1289,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2289,8 +2289,8 @@
         "default_branch": "main",
         "homepage": "https://fluidcad.io",
         "error": null,
-        "stars_prev": 788,
-        "stars_delta": 6
+        "stars_prev": 794,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2332,8 +2332,8 @@
         "default_branch": "main",
         "homepage": "https://opengeometry.io",
         "error": null,
-        "stars_prev": 561,
-        "stars_delta": 1
+        "stars_prev": 562,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2361,8 +2361,8 @@
         "default_branch": "master",
         "homepage": null,
         "error": null,
-        "stars_prev": 591,
-        "stars_delta": 2
+        "stars_prev": 593,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2390,8 +2390,8 @@
         "default_branch": "master",
         "homepage": null,
         "error": null,
-        "stars_prev": 563,
-        "stars_delta": 1
+        "stars_prev": 564,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2419,8 +2419,8 @@
         "default_branch": "main",
         "homepage": "https://smlibpy.classcad.ch",
         "error": null,
-        "stars_prev": 253,
-        "stars_delta": 3
+        "stars_prev": 256,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2457,8 +2457,8 @@
         "default_branch": "develop",
         "homepage": "https://www.pyrevitlabs.io",
         "error": null,
-        "stars_prev": 2072,
-        "stars_delta": 17
+        "stars_prev": 2089,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2494,8 +2494,8 @@
         "default_branch": "develop",
         "homepage": null,
         "error": null,
-        "stars_prev": 1480,
-        "stars_delta": 7
+        "stars_prev": 1487,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2530,8 +2530,8 @@
         "default_branch": "1.x",
         "homepage": "https://www.rhino3d.com/inside/revit/",
         "error": null,
-        "stars_prev": 345,
-        "stars_delta": 2
+        "stars_prev": 347,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2560,8 +2560,8 @@
         "default_branch": "master",
         "homepage": null,
         "error": null,
-        "stars_prev": 659,
-        "stars_delta": 1
+        "stars_prev": 660,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2601,8 +2601,8 @@
         "default_branch": "dev",
         "homepage": null,
         "error": null,
-        "stars_prev": 513,
-        "stars_delta": 2
+        "stars_prev": 515,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2700,8 +2700,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 283,
-        "stars_delta": 1
+        "stars_prev": 284,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2735,8 +2735,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 185,
-        "stars_delta": 1
+        "stars_prev": 186,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2771,8 +2771,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 466,
-        "stars_delta": 2
+        "stars_prev": 468,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2780,7 +2780,7 @@
       "id": "model-mcp",
       "name": "Model MCP",
       "category": "Revit Plugins & Extensions",
-      "description": "Open-source MCP server for Autodesk Revit 2022 to 2027: read, audit and edit live models with 89 tools, one Undo entry per change, and a workstation read-only lock.",
+      "description": "Open-source MCP server for Autodesk Revit 2022 to 2027 with 93 tools to read, check and change live models; actions are on by default, with one Undo entry per transactional model edit and a workstation read-only lock. Reviewed C# tools can be shared as `.mcptools.json` tool packs, and the add-in windows in Revit use the Model MCP Design Kit UI.",
       "website": null,
       "github_url": "https://github.com/sharafutdinovdi/revit-model-mcp",
       "github_repo": "sharafutdinovdi/revit-model-mcp",
@@ -2823,8 +2823,8 @@
         "default_branch": "main",
         "homepage": "https://sharafutdinovdi.github.io/revit-model-mcp/",
         "error": null,
-        "stars_prev": 24,
-        "stars_delta": 2
+        "stars_prev": 26,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3063,8 +3063,8 @@
         "default_branch": "main",
         "homepage": "https://sparx-fire.com",
         "error": null,
-        "stars_prev": 469,
-        "stars_delta": 3
+        "stars_prev": 472,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3110,8 +3110,8 @@
         "default_branch": "master",
         "homepage": "https://github.com/bimwright/rvt-mcp",
         "error": null,
-        "stars_prev": 153,
-        "stars_delta": 16
+        "stars_prev": 169,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3141,8 +3141,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 93,
-        "stars_delta": 3
+        "stars_prev": 96,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3170,8 +3170,8 @@
         "default_branch": "develop",
         "homepage": "https://energyplus.net",
         "error": null,
-        "stars_prev": 1631,
-        "stars_delta": 4
+        "stars_prev": 1635,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3261,8 +3261,8 @@
         "default_branch": "cvsimport",
         "homepage": "https://www.radiance-online.org",
         "error": null,
-        "stars_prev": 197,
-        "stars_delta": 3
+        "stars_prev": 200,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3290,8 +3290,8 @@
         "default_branch": "master",
         "homepage": "https://openfoam.org",
         "error": null,
-        "stars_prev": 2330,
-        "stars_delta": 4
+        "stars_prev": 2334,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3319,8 +3319,8 @@
         "default_branch": "master",
         "homepage": null,
         "error": null,
-        "stars_prev": 864,
-        "stars_delta": 3
+        "stars_prev": 867,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3395,8 +3395,8 @@
         "default_branch": "development",
         "homepage": "https://bim2sim.github.io/bim2sim/",
         "error": null,
-        "stars_prev": 101,
-        "stars_delta": 1
+        "stars_prev": 102,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3595,8 +3595,8 @@
         "default_branch": "master",
         "homepage": null,
         "error": null,
-        "stars_prev": 478,
-        "stars_delta": 1
+        "stars_prev": 479,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3683,8 +3683,8 @@
         "default_branch": "main",
         "homepage": "https://ugr-sail.github.io/sinergym/",
         "error": null,
-        "stars_prev": 241,
-        "stars_delta": 1
+        "stars_prev": 242,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3815,8 +3815,8 @@
         "default_branch": "master",
         "homepage": "https://www.opengeosys.org",
         "error": null,
-        "stars_prev": 126,
-        "stars_delta": 1
+        "stars_prev": 127,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3849,8 +3849,8 @@
         "default_branch": "openseespy",
         "homepage": null,
         "error": null,
-        "stars_prev": 295,
-        "stars_delta": 3
+        "stars_prev": 298,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3886,8 +3886,8 @@
         "default_branch": "master",
         "homepage": "https://sectionproperties.rtfd.io",
         "error": null,
-        "stars_prev": 574,
-        "stars_delta": 1
+        "stars_prev": 575,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3931,8 +3931,8 @@
         "default_branch": "master",
         "homepage": "https://github.com/gem/oq-engine",
         "error": null,
-        "stars_prev": 472,
-        "stars_delta": 1
+        "stars_prev": 473,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -3977,8 +3977,8 @@
         "default_branch": "main",
         "homepage": "https://geoeq.org",
         "error": null,
-        "stars_prev": 93,
-        "stars_delta": 1
+        "stars_prev": 94,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -4036,8 +4036,8 @@
         "default_branch": "main",
         "homepage": "https://docs.geolysis.io",
         "error": null,
-        "stars_prev": 29,
-        "stars_delta": -1
+        "stars_prev": 28,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -4099,8 +4099,8 @@
         "default_branch": "main",
         "homepage": "https://eclipse.dev/sumo",
         "error": null,
-        "stars_prev": 4293,
-        "stars_delta": 3
+        "stars_prev": 4296,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -4164,8 +4164,8 @@
         "default_branch": "develop",
         "homepage": "https://www.aequilibrae.com",
         "error": null,
-        "stars_prev": 230,
-        "stars_delta": 2
+        "stars_prev": 232,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -4262,8 +4262,8 @@
         "default_branch": "dev",
         "homepage": null,
         "error": null,
-        "stars_prev": 434,
-        "stars_delta": 1
+        "stars_prev": 435,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -4296,8 +4296,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 479,
-        "stars_delta": 2
+        "stars_prev": 481,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -4358,8 +4358,8 @@
         "default_branch": "develop",
         "homepage": "https://flopy.readthedocs.io",
         "error": null,
-        "stars_prev": 645,
-        "stars_delta": 1
+        "stars_prev": 646,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -4650,8 +4650,8 @@
         "default_branch": "master",
         "homepage": "openlca.org",
         "error": null,
-        "stars_prev": 272,
-        "stars_delta": 1
+        "stars_prev": 273,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -4740,8 +4740,8 @@
         "default_branch": "master",
         "homepage": "https://dynamobim.org",
         "error": null,
-        "stars_prev": 2057,
-        "stars_delta": 4
+        "stars_prev": 2061,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -4807,8 +4807,8 @@
         "default_branch": "9.x",
         "homepage": null,
         "error": null,
-        "stars_prev": 407,
-        "stars_delta": 1
+        "stars_prev": 408,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -4868,8 +4868,8 @@
         "default_branch": "master",
         "homepage": "https://polygonjs.com",
         "error": null,
-        "stars_prev": 826,
-        "stars_delta": 6
+        "stars_prev": 832,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5159,8 +5159,8 @@
         "default_branch": "master",
         "homepage": "https://openjscad.xyz/",
         "error": null,
-        "stars_prev": 3283,
-        "stars_delta": 3
+        "stars_prev": 3286,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5206,10 +5206,10 @@
         "default_branch": "main",
         "homepage": "https://mcp4rhino.mintlify.app",
         "error": null,
-        "stars_prev": null,
-        "stars_delta": null
+        "stars_prev": 2,
+        "stars_delta": 0
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "home-assistant",
@@ -5242,8 +5242,8 @@
         "default_branch": "dev",
         "homepage": "https://www.home-assistant.io",
         "error": null,
-        "stars_prev": 92546,
-        "stars_delta": -14
+        "stars_prev": 92532,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5273,8 +5273,8 @@
         "default_branch": "main",
         "homepage": "https://www.openhab.org/",
         "error": null,
-        "stars_prev": 2064,
-        "stars_delta": -1
+        "stars_prev": 2063,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5385,8 +5385,8 @@
         "default_branch": "master",
         "homepage": "https://thingsboard.io",
         "error": null,
-        "stars_prev": 22721,
-        "stars_delta": 20
+        "stars_prev": 22741,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5495,8 +5495,8 @@
         "default_branch": "master",
         "homepage": "http://bacnet.sourceforge.net/",
         "error": null,
-        "stars_prev": 610,
-        "stars_delta": 1
+        "stars_prev": 611,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5572,8 +5572,8 @@
         "default_branch": "master",
         "homepage": "https://open62541.org",
         "error": null,
-        "stars_prev": 3287,
-        "stars_delta": 3
+        "stars_prev": 3290,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5611,8 +5611,8 @@
         "default_branch": "master",
         "homepage": "https://buildwithmatter.com",
         "error": null,
-        "stars_prev": 9004,
-        "stars_delta": 4
+        "stars_prev": 9008,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5643,8 +5643,8 @@
         "default_branch": "master",
         "homepage": "http://iobroker.net",
         "error": null,
-        "stars_prev": 1388,
-        "stars_delta": 1
+        "stars_prev": 1389,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5689,8 +5689,8 @@
         "default_branch": "master",
         "homepage": "https://frangoteam.org",
         "error": null,
-        "stars_prev": 5325,
-        "stars_delta": 9
+        "stars_prev": 5334,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5735,8 +5735,8 @@
         "default_branch": "master",
         "homepage": null,
         "error": null,
-        "stars_prev": 1674,
-        "stars_delta": 1
+        "stars_prev": 1675,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5815,8 +5815,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 436,
-        "stars_delta": 2
+        "stars_prev": 438,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5863,8 +5863,8 @@
         "default_branch": "main",
         "homepage": "https://atlas-cmms.com",
         "error": null,
-        "stars_prev": 876,
-        "stars_delta": 3
+        "stars_prev": 879,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5914,8 +5914,8 @@
         "default_branch": "master",
         "homepage": "https://anton.readthedocs.io/en/latest/",
         "error": null,
-        "stars_prev": 211,
-        "stars_delta": 1
+        "stars_prev": 212,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -5995,8 +5995,8 @@
         "default_branch": "rolling",
         "homepage": "https://docs.ros.org",
         "error": null,
-        "stars_prev": 6349,
-        "stars_delta": 14
+        "stars_prev": 6363,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6041,8 +6041,8 @@
         "default_branch": "main",
         "homepage": "https://gazebosim.org",
         "error": null,
-        "stars_prev": 1595,
-        "stars_delta": 3
+        "stars_prev": 1598,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6068,8 +6068,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 468,
-        "stars_delta": 3
+        "stars_prev": 471,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6107,8 +6107,8 @@
         "default_branch": "master",
         "homepage": "https://control.ros.org",
         "error": null,
-        "stars_prev": 1070,
-        "stars_delta": 4
+        "stars_prev": 1074,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6151,8 +6151,8 @@
         "default_branch": "main",
         "homepage": "https://datadrivenconstruction.io/",
         "error": null,
-        "stars_prev": 442,
-        "stars_delta": 15
+        "stars_prev": 457,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6250,8 +6250,8 @@
         "default_branch": "main",
         "homepage": "https://www.aecpilot.com/mcp-guides",
         "error": null,
-        "stars_prev": 2,
-        "stars_delta": 1
+        "stars_prev": 3,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6286,8 +6286,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 411,
-        "stars_delta": 60
+        "stars_prev": 471,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6315,8 +6315,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 146,
-        "stars_delta": 5
+        "stars_prev": 151,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6344,8 +6344,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 100,
-        "stars_delta": 1
+        "stars_prev": 101,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6513,8 +6513,8 @@
         "default_branch": "main",
         "homepage": "https://datadrivenconstruction.io/",
         "error": null,
-        "stars_prev": 562,
-        "stars_delta": 4
+        "stars_prev": 566,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6544,8 +6544,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 1162,
-        "stars_delta": 3
+        "stars_prev": 1165,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6621,8 +6621,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 70,
-        "stars_delta": 2
+        "stars_prev": 72,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6713,8 +6713,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 34,
-        "stars_delta": 1
+        "stars_prev": 35,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -6845,8 +6845,8 @@
         "default_branch": "main",
         "homepage": null,
         "error": null,
-        "stars_prev": 231,
-        "stars_delta": -1
+        "stars_prev": 230,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7067,8 +7067,8 @@
         "default_branch": "master",
         "homepage": "https://www.itwinjs.org",
         "error": null,
-        "stars_prev": 743,
-        "stars_delta": 1
+        "stars_prev": 744,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7112,8 +7112,8 @@
         "default_branch": "main",
         "homepage": "https://playcanvas.com",
         "error": null,
-        "stars_prev": 17375,
-        "stars_delta": 32
+        "stars_prev": 17407,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7157,8 +7157,8 @@
         "default_branch": "master",
         "homepage": "https://nasa-ammos.github.io/3DTilesRendererJS/three/mars.html",
         "error": null,
-        "stars_prev": 2547,
-        "stars_delta": 1
+        "stars_prev": 2548,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7186,8 +7186,8 @@
         "default_branch": "master",
         "homepage": "https://qgis.org",
         "error": null,
-        "stars_prev": 14889,
-        "stars_delta": 19
+        "stars_prev": 14908,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7225,8 +7225,8 @@
         "default_branch": "main",
         "homepage": "https://cesium.com/cesiumjs/",
         "error": null,
-        "stars_prev": 15987,
-        "stars_delta": 7
+        "stars_prev": 15994,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7258,8 +7258,8 @@
         "default_branch": "main",
         "homepage": "https://openlayers.org",
         "error": null,
-        "stars_prev": 12685,
-        "stars_delta": 7
+        "stars_prev": 12692,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7308,8 +7308,8 @@
         "default_branch": "master",
         "homepage": null,
         "error": null,
-        "stars_prev": 9686,
-        "stars_delta": 21
+        "stars_prev": 9707,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7346,8 +7346,8 @@
         "default_branch": "master",
         "homepage": null,
         "error": null,
-        "stars_prev": 5641,
-        "stars_delta": 3
+        "stars_prev": 5644,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7510,8 +7510,8 @@
         "default_branch": "main",
         "homepage": "https://gaia3d.com/",
         "error": null,
-        "stars_prev": 381,
-        "stars_delta": 3
+        "stars_prev": 384,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7560,8 +7560,8 @@
         "default_branch": "main",
         "homepage": "https://grass.osgeo.org",
         "error": null,
-        "stars_prev": 1195,
-        "stars_delta": 4
+        "stars_prev": 1199,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7600,8 +7600,8 @@
         "default_branch": "main",
         "homepage": "http://geoserver.org/",
         "error": null,
-        "stars_prev": 4507,
-        "stars_delta": 1
+        "stars_prev": 4508,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7636,8 +7636,8 @@
         "default_branch": "master",
         "homepage": "https://postgis.net",
         "error": null,
-        "stars_prev": 2272,
-        "stars_delta": 4
+        "stars_prev": 2276,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7670,8 +7670,8 @@
         "default_branch": "master",
         "homepage": "https://gdal.org",
         "error": null,
-        "stars_prev": 6177,
-        "stars_delta": 7
+        "stars_prev": 6184,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7705,8 +7705,8 @@
         "default_branch": "main",
         "homepage": "http://geopandas.org/",
         "error": null,
-        "stars_prev": 5313,
-        "stars_delta": 2
+        "stars_prev": 5315,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7745,8 +7745,8 @@
         "default_branch": "main",
         "homepage": "https://geolibre.app",
         "error": null,
-        "stars_prev": 8824,
-        "stars_delta": 252
+        "stars_prev": 9076,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7778,8 +7778,8 @@
         "default_branch": "master",
         "homepage": "https://cloudcompare.org",
         "error": null,
-        "stars_prev": 4890,
-        "stars_delta": 8
+        "stars_prev": 4898,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7808,8 +7808,8 @@
         "default_branch": "master",
         "homepage": "https://pdal.io",
         "error": null,
-        "stars_prev": 1438,
-        "stars_delta": 3
+        "stars_prev": 1441,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7838,8 +7838,8 @@
         "default_branch": "develop",
         "homepage": "http://potree.org",
         "error": null,
-        "stars_prev": 5680,
-        "stars_delta": 2
+        "stars_prev": 5682,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7875,8 +7875,8 @@
         "default_branch": "master",
         "homepage": "https://opendronemap.org",
         "error": null,
-        "stars_prev": 6644,
-        "stars_delta": 9
+        "stars_prev": 6653,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7953,8 +7953,8 @@
         "default_branch": "master",
         "homepage": "https://www.pelicanmapping.com/home-1/opensource",
         "error": null,
-        "stars_prev": 1829,
-        "stars_delta": 3
+        "stars_prev": 1832,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -7997,8 +7997,8 @@
         "default_branch": "main",
         "homepage": "https://terria.io",
         "error": null,
-        "stars_prev": 1405,
-        "stars_delta": 5
+        "stars_prev": 1410,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -8047,8 +8047,8 @@
         "default_branch": "main",
         "homepage": "https://osmnx.readthedocs.io",
         "error": null,
-        "stars_prev": 5909,
-        "stars_delta": 3
+        "stars_prev": 5912,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -8076,8 +8076,8 @@
         "default_branch": "main",
         "homepage": "https://udst.github.io/urbansim/",
         "error": null,
-        "stars_prev": 558,
-        "stars_delta": 1
+        "stars_prev": 559,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -8136,8 +8136,8 @@
         "default_branch": "master",
         "homepage": "https://pgpointcloud.github.io/pointcloud/",
         "error": null,
-        "stars_prev": 429,
-        "stars_delta": 1
+        "stars_prev": 430,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -8199,8 +8199,8 @@
         "default_branch": "dev",
         "homepage": "https://www.openproject.org",
         "error": null,
-        "stars_prev": 17742,
-        "stars_delta": 114
+        "stars_prev": 17856,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -8230,6 +8230,18 @@
         "stars_delta": 0
       },
       "is_new": false
+    },
+    {
+      "id": "siteview360",
+      "name": "SiteView360",
+      "category": "Project Management",
+      "description": "Desktop app for macOS and Windows that turns a site walk filmed with a 360 camera or a phone, plus a GPX track, into a Street View-style tour on a map, used for pre-construction condition records and progress documentation. Runs locally without uploading anything, shares tours on the local network or as an HTML export, and has a free edition with an optional one-time paid Pro license.",
+      "website": "https://www.anleggtech.no/en/siteview360",
+      "github_url": null,
+      "github_repo": null,
+      "tags": [],
+      "github": null,
+      "is_new": true
     },
     {
       "id": "bidwright",
@@ -8374,8 +8386,8 @@
         "default_branch": "main",
         "homepage": "https://openconstructionerp.com",
         "error": null,
-        "stars_prev": 1498,
-        "stars_delta": 23
+        "stars_prev": 1521,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -8426,8 +8438,8 @@
         "default_branch": "main",
         "homepage": "https://opentakeoff.kentucky-ai.com",
         "error": null,
-        "stars_prev": 905,
-        "stars_delta": 41
+        "stars_prev": 946,
+        "stars_delta": 0
       },
       "is_new": false
     },
