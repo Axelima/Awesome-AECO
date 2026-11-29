@@ -6,7 +6,7 @@
   </linearGradient>
   <clipPath id="r"><rect width="156" height="20" rx="3" fill="#fff"/></clipPath>
   <g clip-path="url(#r)">
-    <rect width="94" height="20" fill="#0f172a"/>
+    <rect width="94" height="20" fill="#111111"/>
     <rect x="94" width="62" height="20" fill="#15803d"/>
     <rect width="156" height="20" fill="url(#s)"/>
   </g>

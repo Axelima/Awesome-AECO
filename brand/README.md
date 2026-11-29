@@ -6,17 +6,29 @@ Official logos, color tokens, OpenGraph social preview assets, and embeddable ba
 
 ---
 
-## Color Palette
+## Color Palette — "Maker Blueprint"
+
+The brand reads like a drafting table: blueprint-blue sheets, a red drafting compass, maker-yellow highlights, thick black outlines, hard offset shadows and a light drafting grid.
 
 | Token | Hex | Role |
 | --- | --- | --- |
-| **Blueprint Blue** | `#0B6E99` | Primary brand color, links, badges |
-| **Drafting Cyan** | `#38BDF8` | Dark-mode accent, highlights, wireframe details |
-| **Structural Navy** | `#0F172A` | Primary dark surface, light-mode headings |
-| **Slate Concrete** | `#475569` | Secondary text, subtle labels |
-| **Paper Light** | `#F8FAFC` | Light surface background, inverted text |
-| **Hairline Grid** | `#E2E8F0` | Dividers, borders, subtle grid lines |
+| **Blueprint Blue** | `#1E88E5` | Primary brand surface (logo sheet), large accents |
+| **Blueprint Blue Deep** | `#1565C0` | Link and accent text on light backgrounds (passes WCAG AA) |
+| **Blueprint Cyan** | `#4FC3F7` | Sheet grid lines, dark-mode accent and links |
+| **Signal Red** | `#E53935` | The compass; sponsor/commercial accents only |
+| **Maker Yellow** | `#FFD600` | Highlights: wordmark shadow, eyebrow labels, primary buttons |
+| **Ink Black** | `#111111` | Outlines and text in light mode |
+| **Graphite** | `#4A4A4A` | Secondary text |
+| **Paper White** | `#FCFCFA` | Page background |
+| **Grid Blue** | `#CFE3F6` | Drafting-grid lines |
+| **Blueprint Navy** | `#0C1729` | Dark-mode page background |
 | **Verified Green** | `#15803D` | `Awesome AECO: verified` badge accent |
+
+**Type:** Archivo 800–900 (display, uppercase wordmark), Inter (body), JetBrains Mono (labels, tags, stats). Logo and social-card text is converted to outlines, so the SVGs need no fonts installed.
+
+**Shape:** 3px black outlines, hard offset shadows (no blur), 4–8px corners.
+
+The same tokens ship as CSS in the website repository (`design-system/tokens.css`).
 
 ---
 
@@ -26,8 +38,8 @@ Official logos, color tokens, OpenGraph social preview assets, and embeddable ba
 | --- | --- | --- |
 | Square Icon (SVG) | [`icon.svg`](icon.svg) | Editable vector icon, favicons (`512×512`) |
 | Square Icon (PNG) | [`icon.png`](icon.png) | GitHub Organization avatar and raster app icons (`512×512`) |
-| Light Wordmark | [`logo-light.svg`](logo-light.svg) | Light backgrounds, documentation headers, slides |
-| Dark Wordmark | [`logo-dark.svg`](logo-dark.svg) | Dark backgrounds, terminal/dev docs, dark themes |
+| Light Logo | [`logo-light.svg`](logo-light.svg) | Compass mark + stacked wordmark for light backgrounds, documentation headers, slides |
+| Dark Logo | [`logo-dark.svg`](logo-dark.svg) | Same lockup with a paper-white wordmark for dark backgrounds |
 | OpenGraph Card (SVG) | [`og-card.svg`](og-card.svg) | Editable vector source (`1200×630`) |
 | OpenGraph Card (PNG) | [`og-card.png`](og-card.png) | GitHub social preview, LinkedIn/X/Slack OpenGraph meta tag (`1200×630`) |
 | LinkedIn Banner (SVG) | [`linkedin-banner.svg`](linkedin-banner.svg) | Editable vector source for LinkedIn Company Page banner (`2256×382`) |

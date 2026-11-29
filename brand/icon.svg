@@ -1,49 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Awesome AECO Icon">
-  <title>Awesome AECO Icon</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#0B3B59"/>
-    </linearGradient>
-    <linearGradient id="topFace" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#0EA5E9"/>
-    </linearGradient>
-    <linearGradient id="leftFace" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0B6E99"/>
-      <stop offset="100%" stop-color="#075985"/>
-    </linearGradient>
-    <linearGradient id="rightFace" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1E293B"/>
-      <stop offset="100%" stop-color="#0F172A"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
-  <!-- Subtle architectural drafting grid -->
-  <g stroke="#38BDF8" stroke-opacity="0.1" stroke-width="1.5">
-    <line x1="128" y1="0" x2="128" y2="512"/>
-    <line x1="256" y1="0" x2="256" y2="512"/>
-    <line x1="384" y1="0" x2="384" y2="512"/>
-    <line x1="0" y1="128" x2="512" y2="128"/>
-    <line x1="0" y1="256" x2="512" y2="256"/>
-    <line x1="0" y1="384" x2="512" y2="384"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Awesome AECO mark">
+  <title>Awesome AECO mark</title>
+  <!-- Paper with drafting grid -->
+  <rect width="512" height="512" fill="#ffffff"/>
+  <g stroke="#cfe3f6" stroke-width="2">
+    <path d="M32 32V480M64 32V480M96 32V480M128 32V480M160 32V480M192 32V480M224 32V480M256 32V480M288 32V480M320 32V480M352 32V480M384 32V480M416 32V480M448 32V480M480 32V480"/>
+    <path d="M32 32H480M32 64H480M32 96H480M32 128H480M32 160H480M32 192H480M32 224H480M32 256H480M32 288H480M32 320H480M32 352H480M32 384H480M32 416H480M32 448H480M32 480H480"/>
   </g>
-  <!-- Isometric BIM Cube / Architectural Structure -->
-  <g transform="translate(256,256)">
-    <!-- Outer hexagon faces -->
-    <polygon points="0,-156 135,-78 0,0 -135,-78" fill="url(#topFace)"/>
-    <polygon points="-135,-78 0,0 0,156 -135,78" fill="url(#leftFace)"/>
-    <polygon points="135,-78 0,0 0,156 135,78" fill="url(#rightFace)"/>
-    <!-- Structural floor-plate lines -->
-    <polyline points="-135,-26 0,52 135,-26" fill="none" stroke="#38BDF8" stroke-width="6" stroke-opacity="0.55"/>
-    <polyline points="-135,26 0,104 135,26" fill="none" stroke="#38BDF8" stroke-width="6" stroke-opacity="0.35"/>
-    <!-- Inner wireframe A-frame / spatial core -->
-    <polygon points="0,-156 135,-78 135,78 0,156 -135,78 -135,-78" fill="none" stroke="#E0F2FE" stroke-width="8" stroke-linejoin="round"/>
-    <line x1="0" y1="0" x2="0" y2="156" stroke="#E0F2FE" stroke-width="8" stroke-linecap="round"/>
-    <line x1="-135" y1="-78" x2="0" y2="0" stroke="#E0F2FE" stroke-width="8" stroke-linecap="round"/>
-    <line x1="135" y1="-78" x2="0" y2="0" stroke="#E0F2FE" stroke-width="8" stroke-linecap="round"/>
-    <!-- Center node -->
-    <circle cx="0" cy="0" r="14" fill="#F8FAFC"/>
-    <circle cx="0" cy="0" r="6" fill="#0B6E99"/>
+  <rect x="8" y="8" width="496" height="496" fill="none" stroke="#111111" stroke-width="16"/>
+  <!-- Yellow "E" block behind -->
+  <path d="M176 150H408V390H176Z" fill="#ffd600" stroke="#111111" stroke-width="12" stroke-linejoin="miter"/>
+  <!-- Blue sheet with "E" notch -->
+  <path d="M104 100H384V200H320V290H384V384H104Z" fill="#1e88e5" stroke="#111111" stroke-width="12" stroke-linejoin="miter"/>
+  <!-- Compass: adjuster bar -->
+  <rect x="150" y="246" width="212" height="18" rx="9" fill="#bdbdbd" stroke="#111111" stroke-width="8"/>
+  <!-- Compass legs -->
+  <g fill="#e53935" stroke="#111111" stroke-width="12" stroke-linejoin="round">
+    <path d="M230 160L268 172L178 430L146 420Z"/>
+    <path d="M282 160L244 172L334 430L366 420Z"/>
+    <!-- Head -->
+    <path d="M220 100H292V160L272 186H240L220 160Z"/>
+    <!-- Handle -->
+    <rect x="240" y="52" width="32" height="56" rx="8"/>
+  </g>
+  <!-- Hinge screw -->
+  <circle cx="256" cy="132" r="13" fill="#bdbdbd" stroke="#111111" stroke-width="7"/>
+  <!-- Needle tips -->
+  <g stroke="#111111" stroke-width="10" stroke-linecap="round">
+    <path d="M160 428L150 462"/>
+    <path d="M352 428L362 462"/>
   </g>
 </svg>
