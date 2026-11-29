@@ -15,10 +15,22 @@ A curated [awesome list](https://github.com/sindresorhus/awesome) of resources f
 | `llms.txt` | AI-agent index for the repository and published website (`https://awesome-aeco.org/`). Update `llms.txt` if files or URLs change |
 | `skills/` | Installable Agent Skills (`awesome-aeco`, `add-after-you-build`) for checking existing AECO tools before building and listing newly built tools |
 | `.mcp.json` | Project MCP configuration pointing to `https://mcp.awesome-aeco.org/mcp` |
-| `scripts/` | Python automation: `lint_readme.py`, `build_catalog.py`, `issue_to_pr.py`, `pr_content_drafts.py`, `movers_digest.py` |
+| `scripts/` | Python automation: `lint_readme.py`, `build_catalog.py`, `issue_to_pr.py`, `pr_content_drafts.py`, `movers_digest.py`, `generate_brand.py` |
+| `brand/`, `badges/` | Canonical brand kit (logos, icon, social cards, badges, palette in `brand/README.md`). Governed by `TRADEMARK.md`, not CC0. Synced to the website on every change |
 | `data/` | Auto-generated `catalog.json` and weekly `movers.md` synced to `awesome-aeco/awesome-aeco.github.io` |
 | `.github/` | Issue forms, pull request templates, Copilot instructions, linting, link-check, suggestion-to-PR, catalog enrichment, and website rebuild workflows |
 | `.gitattributes` | `readme.md` uses `merge=union` so parallel entry additions merge cleanly |
+
+## Brand kit ("Maker Blueprint", adopted November 2026)
+
+The visual identity is **Maker Blueprint**: a red drafting compass shaped like an "A" over a blueprint-blue sheet, a stacked `AWESOME / AECO` wordmark in black Archivo Black-weight type with a maker-yellow offset shadow, thick black outlines, hard offset shadows and a light drafting grid. It replaced the earlier navy/cyan isometric-cube identity.
+
+- **Source of truth:** `brand/` in this repo. The website (`awesome-aeco/awesome-aeco.github.io`) copies these files in `scripts/sync-data.mjs`, and `.github/workflows/trigger-site.yml` rebuilds the site on any `brand/**` push. Push brand changes here first; never edit copies under the website's `public/brand/`.
+- **Palette:** Blueprint Blue `#1E88E5` (surfaces), Blueprint Blue Deep `#1565C0` (link/accent text on light, WCAG AA), Blueprint Cyan `#4FC3F7`, Signal Red `#E53935` (compass and sponsor accents only), Maker Yellow `#FFD600`, Ink Black `#111111`, Graphite `#4A4A4A`, Paper White `#FCFCFA`, Grid Blue `#CFE3F6`, Blueprint Navy `#0C1729` (dark mode), Verified Green `#15803D`. Full table in `brand/README.md`.
+- **CSS tokens:** live in the website repo at `design-system/tokens.css` (the site and the claude.ai Design System artifact both read that file). Keep `brand/README.md` and that file in agreement.
+- **Regenerating assets:** `scripts/generate_brand.py` rebuilds `logo-light.svg`, `logo-dark.svg`, `og-card.svg`, `linkedin-banner.svg` (text outlined, no fonts needed to render) and, with `--png`, the PNGs. Usage is in the script's docstring; it needs `fonttools` and, for PNGs, `rsvg-convert`. Output is deterministic: running it on unchanged sources produces no diff. `brand/icon.svg` (the square mark) is hand-edited, not generated.
+- **Badges** keep their paths (`badges/featured-in-awesome-aeco.svg`, `brand/badges/*.svg`) because third-party READMEs embed them; change colors, never paths.
+- Not automated: the GitHub organization avatar (`brand/icon.png`) and the LinkedIn banner (`brand/linkedin-banner.png`) are uploaded by hand.
 
 ## Rules
 
