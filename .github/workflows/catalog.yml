@@ -36,6 +36,9 @@ jobs:
       - name: Generate weekly Movers & Shakers digest
         run: python3 scripts/movers_digest.py --catalog data/catalog.json --output data/movers.md
 
+      - name: Record weekly star snapshot
+        run: python3 scripts/weekly_snapshot.py --catalog data/catalog.json --output-dir data/weekly
+
       - name: Upload digest artifact
         uses: actions/upload-artifact@v4
         with:
@@ -45,14 +48,14 @@ jobs:
       - name: Commit updated catalog and digest
         id: commit_data
         run: |
-          if git diff --quiet data/catalog.json data/movers.md; then
+          if git add -N data/weekly && git diff --quiet data/catalog.json data/movers.md data/weekly; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/catalog.json data/movers.md
+          git add data/catalog.json data/movers.md data/weekly
           git commit -m "Update catalog metadata and movers digest"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
