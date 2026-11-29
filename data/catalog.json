@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:06:21Z",
+  "generated_at": "2026-11-29T21:06:49Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 242,
+    "total_entries": 243,
     "categories": 15,
-    "github_repos": 219,
-    "enriched_repos": 219,
+    "github_repos": 220,
+    "enriched_repos": 220,
     "archived_repos": 0,
     "fetch_errors": 0
   },
@@ -1863,8 +1863,8 @@
         "default_branch": "main",
         "homepage": "https://editor.pascal.app",
         "error": null,
-        "stars_prev": 25883,
-        "stars_delta": 1
+        "stars_prev": 25884,
+        "stars_delta": 0
       },
       "is_new": false
     },
@@ -2151,7 +2151,7 @@
       ],
       "github": {
         "full_name": "rodeobuild/rodeo",
-        "stars": 39,
+        "stars": 40,
         "forks": 7,
         "open_issues": 0,
         "language": "TypeScript",
@@ -2172,7 +2172,7 @@
         "homepage": "https://rodeo.build",
         "error": null,
         "stars_prev": 39,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "is_new": false
     },
@@ -8241,7 +8241,7 @@
       "github_repo": null,
       "tags": [],
       "github": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bidwright",
@@ -8583,6 +8583,43 @@
       ],
       "github": null,
       "is_new": false
+    },
+    {
+      "id": "vynoriq-planmark",
+      "name": "Vynoriq PlanMark",
+      "category": "Cost Estimation & Quantity Takeoff",
+      "description": "Free, open-source PDF drawing markup in the browser: revision clouds, callouts and stamps, length, area and count take-off at the sheet scale, and revision compare. Files are not uploaded.",
+      "website": "https://vynoriq.com/tools/planmark/",
+      "github_url": "https://github.com/vynoriq/free-tools",
+      "github_repo": "vynoriq/free-tools",
+      "tags": [
+        "Cost/BOQ"
+      ],
+      "github": {
+        "full_name": "vynoriq/free-tools",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "TypeScript",
+        "license": "MIT",
+        "topics": [
+          "background-removal",
+          "browser-tools",
+          "construction",
+          "pdf-tools",
+          "primavera-p6",
+          "typescript",
+          "urdu"
+        ],
+        "archived": false,
+        "pushed_at": "2026-11-29T19:29:51Z",
+        "default_branch": "main",
+        "homepage": "https://vynoriq.com/tools/",
+        "error": null,
+        "stars_prev": null,
+        "stars_delta": null
+      },
+      "is_new": true
     }
   ]
 }
