@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W49",
- "generated_at": "2026-11-30T11:25:39Z",
+ "generated_at": "2026-11-30T11:43:01Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -222,7 +222,7 @@
   "bonsai-formerly-blenderbim": {
    "name": "Bonsai (formerly BlenderBIM)",
    "category": "Parametric & Computational Design",
-   "stars": null,
+   "stars": 3010,
    "archived": false
   },
   "bowerbird": {
@@ -690,7 +690,7 @@
   "home-assistant": {
    "name": "Home Assistant",
    "category": "IoT & Smart Buildings",
-   "stars": 92554,
+   "stars": 92555,
    "archived": false
   },
   "honeybee-energy": {
@@ -1158,7 +1158,7 @@
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 25898,
+   "stars": 25899,
    "archived": false
   },
   "pdal": {
@@ -1194,7 +1194,7 @@
   "potree": {
    "name": "Potree",
    "category": "GIS & Mapping",
-   "stars": 5682,
+   "stars": 5684,
    "archived": false
   },
   "prompt2cad": {
