@@ -7,6 +7,7 @@ import argparse
 import json
 import os
 import subprocess
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -21,22 +22,45 @@ SUBSTACK_URL = "https://awesomeaeco.substack.com"
 
 def load_entries_from_git_ref(ref: str, readme_rel: str = "readme.md") -> list[dict[str, Any]]:
     content = subprocess.check_output(["git", "show", f"{ref}:{readme_rel}"], text=True)
-    tmp = Path("/tmp/_awesome_aeco_ref_readme.md")
-    tmp.write_text(content, encoding="utf-8")
+    with tempfile.NamedTemporaryFile("w", suffix=".md", encoding="utf-8", delete=False) as fh:
+        fh.write(content)
+        tmp = Path(fh.name)
     try:
         return parse_readme(tmp)
     finally:
         tmp.unlink(missing_ok=True)
 
 
+def _format_names(entries: list[dict[str, Any]]) -> str:
+    bold = [f"**{e['name']}**" for e in entries]
+    if len(bold) == 1:
+        return bold[0]
+    if len(bold) == 2:
+        return f"{bold[0]} and {bold[1]}"
+    return ", ".join(bold[:-1]) + f", and {bold[-1]}"
+
+
+def _entry_urls(entry: dict[str, Any]) -> set[str]:
+    urls: set[str] = set()
+    for key in ("github_url", "website"):
+        val = (entry.get(key) or "").strip().rstrip("/").lower()
+        if val:
+            urls.add(val)
+    return urls
+
+
 def build_badge_comment(new_entries: list[dict[str, Any]]) -> str:
-    names = ", ".join(f"**{e['name']}**" for e in new_entries)
+    names = _format_names(new_entries)
+    plural = len(new_entries) > 1
+    entry_word = "entries" if plural else "entry"
+    pronoun = "them" if plural else "it"
+    project_phrase = "these projects" if plural else "this project"
     return (
         f"Thank you for contributing {names} to **Awesome AECO**!\n\n"
-        f"Your entry will shortly be live in the searchable directory at [{DIRECTORY_URL}]({DIRECTORY_URL}) "
-        "and indexed in `catalog.json`, `llms.txt`, and `awesome-aeco-mcp` so both engineers and AI coding agents "
-        "discover and reuse it instead of rebuilding it from scratch.\n\n"
-        "If you maintain this project, you're welcome to add the **Featured in Awesome AECO** badge to your README:\n\n"
+        f"Your {entry_word} will shortly be live in the searchable directory at [awesome-aeco.org/awesome]({DIRECTORY_URL}) "
+        f"and indexed in `catalog.json`, `llms.txt`, and `awesome-aeco-mcp` so engineers and AI coding agents can "
+        f"discover and reuse {pronoun} instead of rebuilding from scratch.\n\n"
+        f"If you maintain {project_phrase}, you're welcome to add the **Featured in Awesome AECO** badge to your README:\n\n"
         "**Markdown**\n"
         "```markdown\n"
         f"[![Featured in Awesome AECO]({BADGE_URL})]({REPO_URL})\n"
@@ -114,7 +138,12 @@ def main() -> int:
     head_entries = load_entries_from_git_ref(args.head)
 
     base_ids = {e["id"] for e in base_entries}
-    new_entries = [e for e in head_entries if e["id"] not in base_ids]
+    base_urls = {url for e in base_entries for url in _entry_urls(e)}
+    new_entries = [
+        e
+        for e in head_entries
+        if e["id"] not in base_ids and not (_entry_urls(e) & base_urls)
+    ]
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
     (args.out_dir / "new_entries.json").write_text(
