@@ -202,3 +202,45 @@ if "--png" in sys.argv:
         subprocess.run(["rsvg-convert", "-w", str(width), os.path.join(OUT, svg_name),
                         "-o", os.path.join(OUT, png_name)], check=True)
         print("wrote", os.path.join(OUT, png_name))
+
+    # ---------- Browser, home-screen and app icons (all from icon.svg) ----------
+    import re, struct, tempfile
+
+    def render(svg_path, width, out_path):
+        subprocess.run(["rsvg-convert", "-w", str(width), svg_path, "-o", out_path], check=True)
+
+    icon_svg = os.path.join(OUT, "icon.svg")
+    render(icon_svg, 192, os.path.join(OUT, "icon-192.png"))          # web manifest
+    render(icon_svg, 180, os.path.join(OUT, "apple-touch-icon.png"))  # iOS home screen
+    print("wrote icon-192.png, apple-touch-icon.png")
+
+    # Maskable icon: Android crops to a circle or squircle, so the whole tile (288px) fits inside the
+    # central 80% safe zone on a Paper White square.
+    inner = open(icon_svg).read()
+    inner = re.sub(r"<\?xml[^>]*>", "", inner)
+    inner = re.sub(r"^\s*<svg\b[^>]*>|</svg>\s*$", "", inner.strip())  # keep only the drawing
+    maskable = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">'
+                f'<rect width="512" height="512" fill="{PAPER}"/>'
+                f'<g transform="translate(112 112) scale(0.5625)">{inner}</g></svg>')
+    with tempfile.NamedTemporaryFile("w", suffix=".svg", delete=False) as fh:
+        fh.write(maskable)
+    render(fh.name, 512, os.path.join(OUT, "icon-maskable-512.png"))
+    os.unlink(fh.name)
+    print("wrote icon-maskable-512.png")
+
+    # favicon.ico with 16, 32 and 48 px PNG frames (PNG-in-ICO, no extra dependencies).
+    frames = []
+    with tempfile.TemporaryDirectory() as tmp:
+        for size in (16, 32, 48):
+            out = os.path.join(tmp, f"{size}.png")
+            render(icon_svg, size, out)
+            frames.append((size, open(out, "rb").read()))
+    header = struct.pack("<HHH", 0, 1, len(frames))
+    offset = 6 + 16 * len(frames)
+    entries, blobs = b"", b""
+    for size, data in frames:
+        entries += struct.pack("<BBBBHHII", size % 256, size % 256, 0, 0, 1, 32, len(data), offset + len(blobs))
+        blobs += data
+    with open(os.path.join(OUT, "favicon.ico"), "wb") as fh:
+        fh.write(header + entries + blobs)
+    print("wrote favicon.ico")

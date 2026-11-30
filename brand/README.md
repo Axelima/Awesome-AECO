@@ -59,6 +59,10 @@ These support the palette in the website UI. They are not logo or marketing colo
 | --- | --- | --- |
 | Square Icon (SVG) | [`icon.svg`](icon.svg) | Editable vector icon, favicons (`512×512`) |
 | Square Icon (PNG) | [`icon.png`](icon.png) | GitHub Organization avatar and raster app icons (`512×512`) |
+| Favicon | [`favicon.ico`](favicon.ico) | Legacy browser favicon with 16, 32 and 48 px frames |
+| Apple Touch Icon | [`apple-touch-icon.png`](apple-touch-icon.png) | iOS/iPadOS home-screen icon (`180×180`) |
+| App Icon 192 | [`icon-192.png`](icon-192.png) | Web app manifest icon (`192×192`) |
+| Maskable App Icon | [`icon-maskable-512.png`](icon-maskable-512.png) | Web app manifest `maskable` icon: the tile sits inside the central safe zone on Paper White (`512×512`) |
 | Light Logo | [`logo-light.svg`](logo-light.svg) | Compass mark + stacked wordmark for light backgrounds, documentation headers, slides |
 | Dark Logo | [`logo-dark.svg`](logo-dark.svg) | Same lockup with a paper-white wordmark for dark backgrounds |
 | OpenGraph Card (SVG) | [`og-card.svg`](og-card.svg) | Editable vector source (`1200×630`) |
