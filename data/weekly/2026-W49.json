@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W49",
- "generated_at": "2026-11-30T18:14:07Z",
+ "generated_at": "2026-11-30T20:02:52Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -216,7 +216,7 @@
   "bimwright": {
    "name": "BIMwright",
    "category": "Revit Plugins & Extensions",
-   "stars": 169,
+   "stars": 170,
    "archived": false
   },
   "blendergis": {
@@ -342,7 +342,7 @@
   "compas": {
    "name": "COMPAS",
    "category": "Parametric & Computational Design",
-   "stars": 392,
+   "stars": 393,
    "archived": false
   },
   "compas-wood": {
@@ -552,13 +552,13 @@
   "fluidcad": {
    "name": "FluidCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 796,
+   "stars": 797,
    "archived": false
   },
   "freecad": {
    "name": "FreeCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 35905,
+   "stars": 35906,
    "archived": false
   },
   "freecad-ai": {
@@ -594,7 +594,7 @@
   "gdal": {
    "name": "GDAL",
    "category": "GIS & Mapping",
-   "stars": 6191,
+   "stars": 6192,
    "archived": false
   },
   "geoeq": {
@@ -606,7 +606,7 @@
   "geolibre": {
    "name": "GeoLibre",
    "category": "GIS & Mapping",
-   "stars": 9148,
+   "stars": 9153,
    "archived": false
   },
   "geolysis": {
@@ -858,7 +858,7 @@
   "iobroker": {
    "name": "ioBroker",
    "category": "IoT & Smart Buildings",
-   "stars": 1389,
+   "stars": 1390,
    "archived": false
   },
   "itwin-js": {
@@ -900,7 +900,7 @@
   "librecad": {
    "name": "LibreCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 6648,
+   "stars": 6649,
    "archived": false
   },
   "libredwg": {
@@ -1002,7 +1002,7 @@
   "node-opcua": {
    "name": "Node-OPCUA",
    "category": "IoT & Smart Buildings",
-   "stars": 1676,
+   "stars": 1677,
    "archived": false
   },
   "online-3d-viewer": {
@@ -1020,7 +1020,7 @@
   "open-cad-studio": {
    "name": "Open CAD Studio",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 4356,
+   "stars": 4355,
    "archived": false
   },
   "open-cascade-technology": {
@@ -1050,7 +1050,7 @@
   "opendronemap": {
    "name": "OpenDroneMap",
    "category": "GIS & Mapping",
-   "stars": 6657,
+   "stars": 6658,
    "archived": false
   },
   "opendsm": {
@@ -1098,7 +1098,7 @@
   "openproject": {
    "name": "OpenProject",
    "category": "Project Management",
-   "stars": 17877,
+   "stars": 17879,
    "archived": false
   },
   "openquake-engine": {
@@ -1128,7 +1128,7 @@
   "openskp": {
    "name": "OpenSKP",
    "category": "BIM (Building Information Modeling)",
-   "stars": 213,
+   "stars": 214,
    "archived": false
   },
   "openstudio": {
@@ -1170,13 +1170,13 @@
   "pascal-editor": {
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 25902,
+   "stars": 25904,
    "archived": false
   },
   "pdal": {
    "name": "PDAL",
    "category": "GIS & Mapping",
-   "stars": 1441,
+   "stars": 1442,
    "archived": false
   },
   "pgpointcloud": {
@@ -1206,7 +1206,7 @@
   "potree": {
    "name": "Potree",
    "category": "GIS & Mapping",
-   "stars": 5686,
+   "stars": 5687,
    "archived": false
   },
   "prompt2cad": {
@@ -1236,7 +1236,7 @@
   "pyrevit": {
    "name": "pyRevit",
    "category": "Revit Plugins & Extensions",
-   "stars": 2090,
+   "stars": 2091,
    "archived": false
   },
   "pyswmm": {
@@ -1254,7 +1254,7 @@
   "qgis": {
    "name": "QGIS",
    "category": "GIS & Mapping",
-   "stars": 14917,
+   "stars": 14918,
    "archived": false
   },
   "qgis-mcp": {
