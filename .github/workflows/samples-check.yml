@@ -1,0 +1,53 @@
+name: Check sample files
+
+on:
+  pull_request:
+    paths: [data/samples.json, scripts/check_samples.py, readme.md]
+  push:
+    branches: [main]
+    paths: [data/samples.json, scripts/check_samples.py]
+  schedule:
+    - cron: "30 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify pinned sample files (size, sha256, format, no redirects)
+        id: check
+        run: python3 scripts/check_samples.py --report samples-report.md
+
+      - name: Track sample file drift in a maintenance issue
+        if: always() && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTCOME: ${{ steps.check.outcome }}
+        run: |
+          title="[Maintenance] Sample file drift in data/samples.json"
+          number=$(gh issue list --state open --search "\"$title\" in:title" --json number,title \
+            --jq ".[] | select(.title == \"$title\") | .number" | head -1)
+          if [ "$OUTCOME" = "success" ]; then
+            if [ -n "$number" ]; then
+              gh issue close "$number" --comment "All pinned sample files verified again. Closing automatically."
+            fi
+            exit 0
+          fi
+          if [ ! -f samples-report.md ]; then
+            echo "Check failed before writing a report; see the job log." > samples-report.md
+          fi
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file samples-report.md
+          else
+            gh issue create --title "$title" --body-file samples-report.md
+          fi

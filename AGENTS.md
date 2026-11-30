@@ -15,9 +15,9 @@ A curated [awesome list](https://github.com/sindresorhus/awesome) of resources f
 | `llms.txt` | AI-agent index for the repository and published website (`https://awesome-aeco.org/`). Update `llms.txt` if files or URLs change |
 | `skills/` | Installable Agent Skills (`awesome-aeco`, `add-after-you-build`) for checking existing AECO tools before building and listing newly built tools |
 | `.mcp.json` | Project MCP configuration pointing to `https://mcp.awesome-aeco.org/mcp` |
-| `scripts/` | Python automation: `lint_readme.py`, `build_catalog.py`, `issue_to_pr.py`, `pr_content_drafts.py`, `movers_digest.py`, `weekly_snapshot.py`, `generate_brand.py` |
+| `scripts/` | Python automation: `lint_readme.py`, `build_catalog.py`, `check_samples.py`, `issue_to_pr.py`, `pr_content_drafts.py`, `movers_digest.py`, `weekly_snapshot.py`, `generate_brand.py` |
 | `brand/`, `badges/` | Canonical brand kit (logos, icon, social cards, badges, palette in `brand/README.md`). Governed by `TRADEMARK.md`, not CC0. Synced to the website on every change |
-| `data/` | Auto-generated `catalog.json`, `movers.md` and `weekly/` (one star snapshot per ISO week plus `index.json`, used for the website's weekly Movers archive and RSS feed), synced to `awesome-aeco/awesome-aeco.github.io` |
+| `data/` | Auto-generated `catalog.json`, `movers.md` and `weekly/` (one star snapshot per ISO week plus `index.json`, used for the website's weekly Movers archive and RSS feed), synced to `awesome-aeco/awesome-aeco.github.io`. `samples.json` is hand-curated, not generated: sample files pinned to an origin commit with sha256 and attribution, verified weekly by `check_samples.py` |
 | `.github/` | Issue forms, pull request templates, Copilot instructions, linting, link-check, suggestion-to-PR, catalog enrichment, and website rebuild workflows |
 | `.gitattributes` | `readme.md` uses `merge=union` so parallel entry additions merge cleanly |
 
