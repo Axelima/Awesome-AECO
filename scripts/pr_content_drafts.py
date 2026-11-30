@@ -15,6 +15,8 @@ from build_catalog import fetch_github_repo, parse_readme
 BADGE_URL = "https://raw.githubusercontent.com/awesome-aeco/Awesome-AECO/main/badges/featured-in-awesome-aeco.svg"
 REPO_URL = "https://github.com/awesome-aeco/Awesome-AECO"
 DIRECTORY_URL = "https://awesome-aeco.org/awesome/"
+TOOL_BASE_URL = "https://awesome-aeco.org/tools"
+SUBSTACK_URL = "https://awesomeaeco.substack.com"
 
 
 def load_entries_from_git_ref(ref: str, readme_rel: str = "readme.md") -> list[dict[str, Any]]:
@@ -69,10 +71,10 @@ def build_content_drafts(new_entries: list[dict[str, Any]], token: str | None) -
             f"- **Stats:** {meta_str}",
             f"- **URL:** {primary_url}",
             "",
-            "### Open AECO Digest (Newsletter Blurb)",
-            f"> **[{entry['name']}]({primary_url})** (*{entry['category']}* · {meta_str}) — {entry['description']}",
+            "### Open AECO Digest (Substack Newsletter Blurb)",
+            f"> **[{entry['name']}]({primary_url})** (*{entry['category']}* · {meta_str}) — {entry['description']} ([Directory page]({TOOL_BASE_URL}/{entry['id']}/))",
             "",
-            "### LinkedIn Draft",
+            "### LinkedIn Draft (`linkedin.com/company/awesome-aeco`)",
             "```text",
             f"New in Awesome AECO ({entry['category']}): {entry['name']}",
             "",
@@ -80,18 +82,20 @@ def build_content_drafts(new_entries: list[dict[str, Any]], token: str | None) -
             "",
             f"Stack / Details: {meta_str}",
             f"Explore the project: {primary_url}",
-            f"Full curated directory: {REPO_URL}",
+            f"Directory & metadata: {TOOL_BASE_URL}/{entry['id']}/",
+            f"Bi-weekly digest: {SUBSTACK_URL}",
             "",
             "#AECO #OpenBIM #AEC #OpenSource",
             "```",
             "",
-            "### X / Bluesky Draft",
+            "### X (`@Awesome_AECO`) / Bluesky (`@awesome-aeco.org`) Draft",
             "```text",
             f"Added to Awesome AECO ({entry['category']}): {entry['name']}",
             "",
             f"{entry['description']}",
             "",
             f"{primary_url}",
+            f"Directory: {TOOL_BASE_URL}/{entry['id']}/",
             "```",
             "",
         ])

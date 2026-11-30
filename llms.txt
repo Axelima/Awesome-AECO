@@ -27,5 +27,8 @@
 ## Optional
 
 - [Repository](https://github.com/awesome-aeco/Awesome-AECO): Source, issues and pull requests.
+- [GitHub Organization](https://github.com/awesome-aeco): Organization hosting the list, web portal, and MCP server.
+- [Newsletter (Substack)](https://awesomeaeco.substack.com): Bi-weekly *Open AECO Digest* covering new tools, weekly star movers, and openBIM workflow teardowns.
+- [Official Social Channels](https://awesome-aeco.org/about/#channels): [LinkedIn](https://www.linkedin.com/company/awesome-aeco), [X (@Awesome_AECO)](https://x.com/Awesome_AECO), [Bluesky (@awesome-aeco.org)](https://bsky.app/profile/awesome-aeco.org), and [YouTube (@Awesome-AECO)](https://www.youtube.com/@Awesome-AECO).
 - [License (CC0 1.0)](https://raw.githubusercontent.com/awesome-aeco/Awesome-AECO/main/LICENSE): Public-domain dedication for the curated list content.
 - [Trademark & Brand Policy](https://raw.githubusercontent.com/awesome-aeco/Awesome-AECO/main/TRADEMARK.md): Usage terms for the Awesome AECO name, logos, and badges.

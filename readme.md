@@ -8,6 +8,8 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 > **Don't reinvent the wheel:** Search the [web directory](https://awesome-aeco.org/awesome/), connect your AI coding agent via MCP (`https://mcp.awesome-aeco.org/mcp` or `npx -y awesome-aeco-mcp`), or install the agent skill (`npx skills add awesome-aeco/Awesome-AECO`) so your agent checks existing AECO libraries before building from scratch.
 >
 > **Built an AECO tool?** [Submit it via the 1-minute form](https://github.com/awesome-aeco/Awesome-AECO/issues/new?template=suggest-resource.yml) (no Git required) or open a PR. Listed tools are automatically indexed in [awesome-aeco.org](https://awesome-aeco.org/awesome/), `catalog.json`, `llms.txt`, and `awesome-aeco-mcp`.
+>
+> **Stay updated:** Subscribe to the [Open AECO Digest newsletter](https://awesomeaeco.substack.com) or [RSS feed](https://awesome-aeco.org/feed.xml), and follow on [LinkedIn](https://www.linkedin.com/company/awesome-aeco), [X](https://x.com/Awesome_AECO), [Bluesky](https://bsky.app/profile/awesome-aeco.org), and [YouTube](https://www.youtube.com/@Awesome-AECO).
 
 ## Contents
 
@@ -385,6 +387,22 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **revit-mcp-server**
   Open-source Model Context Protocol server providing 80+ AI automation tools for Autodesk Revit 2023 to 2026.
   *GitHub: [LuDattilo/revit-mcp-server](https://github.com/LuDattilo/revit-mcp-server)*
+
+- **Horizun Revit MCP**
+  Open-source (Apache-2.0) Windows MCP server and Revit add-in for Autodesk Revit 2023 to 2027 with 110 tools for architectural and structural modeling, sheets, model audits, quantities, Excel, Power BI and exports.
+  *GitHub: [HorizunGroup/horizun-revit-mcp](https://github.com/HorizunGroup/horizun-revit-mcp)*
+
+- **AEC Model Bridge**
+  Open-source (GPL-3.0) MCP server and native Autodesk Revit add-in for live model inspection, automated QA checks and controlled AI-assisted parameter and element updates.
+  *GitHub: [Sam-AEC/aec-model-bridge](https://github.com/Sam-AEC/aec-model-bridge)*
+
+- **RevitMCP**
+  Open-source pyRevit extension and Python MCP server exposing 46 tools over local stdio or a web UI for querying live Autodesk Revit sessions, elements and views from AI clients.
+  *GitHub: [oakplank/RevitMCP](https://github.com/oakplank/RevitMCP)*
+
+- **RevitCortex**
+  Open-source pure-C# MCP server for Autodesk Revit 2023 to 2027 with 173 tools, typed errors, session state, dynamic tool discovery, IFC reconstruction and Power BI integration.
+  *GitHub: [LuDattilo/RevitCortex](https://github.com/LuDattilo/RevitCortex)*
 
 ## Simulation & Analysis
 
