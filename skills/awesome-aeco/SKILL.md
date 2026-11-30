@@ -23,6 +23,10 @@ When the user asks to build or prototype an AECO capability (for example: parsin
    - Present the top 2–5 existing maintained matches with their **name**, **language**, **license**, **stars/activity**, and **URL**.
    - Note any archived tools and point to active replacements instead.
    - Highlight the gap if nothing fits the user's language, license, or architecture — then proceed with building, or recommend wrapping/extending an existing library.
+3. **Need test data? Use licence-checked sample files:** When the work needs IFC, IDS or BCF files for tests, fixtures, demos or tutorials, do not download random models from GitHub (many have no licence, academic-only terms or unknown origin).
+   - **Preferred (MCP):** call `find_sample_files` (filter by `format`, `schema` such as `IFC2X3`/`IFC4`/`IFC4X3`, `discipline`, `max_bytes`, `editable`, or `expected_result` for pass/fail validation cases), then `get_sample_file` for a download-and-verify snippet.
+   - **Fallback (HTTP):** read `https://awesome-aeco.org/data/samples.json` or browse `https://awesome-aeco.org/samples/`.
+   - Download from the pinned URL, check the SHA-256, and copy the file's credit line into the README or test fixtures. Files marked "use unmodified" (CC BY-ND) may be run as-is but never committed or published in edited form; use an editable file when the task needs changes.
 
 ---
 
