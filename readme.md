@@ -28,6 +28,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   - [GIS \& Mapping](#gis--mapping)
   - [Project Management](#project-management)
   - [Cost Estimation \& Quantity Takeoff](#cost-estimation--quantity-takeoff)
+  - [Sample Models \& Datasets](#sample-models--datasets)
   - [FAQ](#faq)
   - [Related Lists](#related-lists)
   - [Contribute](#contribute)
@@ -1049,6 +1050,68 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Free US screening calculators for heat pump and mini-split size, airflow, duct diameter, water heater first-hour rating and replacement cost ranges, each showing the formula with the entered values. Results are planning estimates, not a Manual J load calculation.
   *Website: [hvac-calculators.vercel.app](https://hvac-calculators.vercel.app/)*
 
+## Sample Models & Datasets
+
+- **buildingSMART Certification Datasets**
+  Simple building and infrastructure scenes provided in IFC2x3, IFC4 and IFC4.3 ADD2, used for education, implementation and software certification. Licensed CC BY 4.0.
+  *GitHub: [buildingSMART/Certification-datasets](https://github.com/buildingSMART/Certification-datasets)*
+
+- **Community Sample Test Files**
+  Community-contributed IFC, BCF and IDS examples, including the Duplex Apartment, Medical-Dental Clinic and an IFC4.3 Chesapeake Bay Bridge-Tunnel model. Licensed CC BY 4.0 except where a dataset README states other terms.
+  *GitHub: [buildingsmart-community/Community-Sample-Test-Files](https://github.com/buildingsmart-community/Community-Sample-Test-Files)*
+
+- **KIT IFC Examples**
+  IFC4 example buildings from the Karlsruhe Institute of Technology, including AC20-FZK-Haus and AC20-Institute-Var-2, plus bridge and road test files. Released for unrestricted use with credit to IAI/KIT.
+  *Website: [ifcwiki.org](https://www.ifcwiki.org/index.php?title=KIT_IFC_Examples)*
+
+- **IFC Gherkin Rules**
+  Normative rules of the buildingSMART IFC Validation Service, with over 800 pass and fail IFC test files organised by rule.
+  *GitHub: [buildingSMART/ifc-gherkin-rules](https://github.com/buildingSMART/ifc-gherkin-rules)*
+
+- **IDS Audit Tool**
+  Command-line tool and library that checks IDS files for schema and semantic errors, with sets of valid and invalid IDS test files.
+  *GitHub: [buildingSMART/IDS-Audit-tool](https://github.com/buildingSMART/IDS-Audit-tool)*
+
+- **3DBAG**
+  Open 3D building model of the Netherlands at LoD1.2 to LoD2.2, delivered as tiled CityJSON, GeoPackage, OBJ, 3D Tiles and experimental IFC 4.3. Licensed CC BY 4.0.
+  *Website: [3dbag.nl](https://3dbag.nl/) · GitHub: [3DBAG/3dbag-pipeline](https://github.com/3DBAG/3dbag-pipeline)*
+
+- **Helsinki 3D City Models**
+  City information model of Helsinki in CityGML and reality-mesh formats, downloadable by map sheet or WFS. Licensed CC BY 4.0.
+  *Website: [avoindata.suomi.fi](https://avoindata.suomi.fi/data/en_GB/dataset/helsingin-3d-kaupunkimalli)*
+
+- **GNI BIM Dataset**
+  224 anonymised IFC building models from Technical University of Munich student projects, for BIM research and machine learning. Licensed CC BY 4.0.
+  *Website: [zenodo.org](https://zenodo.org/records/19722012) · GitHub: [ZijianWang-ZW/GNI-BIM-Dataset](https://github.com/ZijianWang-ZW/GNI-BIM-Dataset)*
+
+- **IFC-Bench**
+  Benchmark of 1,027 questions over 37 IFC models for evaluating LLM-based information extraction from BIM. Licensed CC BY 4.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/sylvainHellin/ifc-bench)*
+
+- **BIM-Edit**
+  Benchmark of 324 natural-language editing tasks on IFC models, scored on geometric, semantic and topological criteria. Licensed CC BY 4.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/BIM-Edit/BIM-Edit)*
+
+- **IfcEditBench**
+  1,990 IFC editing tasks on 13 real projects, each checked by validity, intent, dependency and preservation checkers. Licensed CC BY 4.0.
+  *Website: [huggingface.co](https://huggingface.co/datasets/wbw520wbw520/ifceditbench)*
+
+- **BIMCompNet**
+  Multimodal dataset of building components from real BIM models across 87 IFC classes, in mesh, image, point cloud, voxel and graph form. Code and the balanced subset are MIT licensed.
+  *GitHub: [Yang-Mingsong/BIMCompNet](https://github.com/Yang-Mingsong/BIMCompNet)*
+
+- **SAGC-A68**
+  Space access graphs from 68 apartment building models for graph-based classification of space functions and elements. Licensed CC BY 4.0.
+  *Website: [zenodo.org](https://zenodo.org/records/7805872) · GitHub: [A2Amir/SAGC-A68](https://github.com/A2Amir/SAGC-A68)*
+
+- **LivingBIM**
+  As-designed BIM, as-built point clouds and panoramas of an academic building for scan-to-BIM research. Licensed CC BY 4.0.
+  *Website: [zenodo.org](https://zenodo.org/records/17934615)*
+
+- **Swiss Dwellings**
+  Floor-plan geometry and simulation results for about 45,000 apartments in 3,100 Swiss buildings. Licensed CC BY 4.0.
+  *Website: [zenodo.org](https://zenodo.org/records/7788422)*
+
 ## FAQ
 
 ### What is AECO?
@@ -1110,6 +1173,7 @@ Use the [Suggest a resource form](https://github.com/awesome-aeco/Awesome-AECO/i
 - [Awesome Open Geoscience](https://github.com/softwareunderground/awesome-open-geoscience): open-source tools across the geoscience community.
 - [Awesome AI Tools for AEC](https://github.com/barbosaihan/Awesome-AEC-AI-Tools): MCP servers, AI agent skills and AI applications for architecture, engineering and construction.
 - [Awesome AEC MCP Servers](https://github.com/Daviidro/awesome-aec-mcp): Model Context Protocol servers for BIM, CAD, GIS and 3D workflows.
+- [Awesome BIM Datasets](https://github.com/nbharathik/awesome-bim-datasets): datasets for BIM, floor plans, point clouds and AI research in AECO.
 
 ## Contribute
 

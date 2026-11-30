@@ -27,6 +27,7 @@ A resource should be:
 - **Public and usable**: open source, free, or with a publicly accessible website. No placeholder, empty or "coming soon" projects.
 - **Maintained or historically significant**: archived projects may be listed only if still widely used, and the description should say so.
 - **Not self-promotional spam**: you are welcome to suggest your own project if it meets the criteria above, but say so in the pull request.
+- **Datasets and sample models state their licence**: entries in *Sample Models & Datasets* name the licence in the description (for example "Licensed CC BY 4.0."). Sources with no licence, academic-only or non-commercial terms, or access that needs approval are not listed.
 
 ## Entry format
 
