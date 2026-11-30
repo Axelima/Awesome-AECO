@@ -69,6 +69,10 @@ These support the palette in the website UI. They are not logo or marketing colo
 | OpenGraph Card (PNG) | [`og-card.png`](og-card.png) | GitHub social preview, LinkedIn/X/Slack OpenGraph meta tag (`1200×630`) |
 | LinkedIn Banner (SVG) | [`linkedin-banner.svg`](linkedin-banner.svg) | Editable vector source for LinkedIn Company Page banner (`2256×382`) |
 | LinkedIn Banner (PNG) | [`linkedin-banner.png`](linkedin-banner.png) | Ready-to-upload 2× retina LinkedIn Company Page banner (`2256×382`) |
+| Social Banner (SVG) | [`social-banner.svg`](social-banner.svg) | Editable vector source for X and Bluesky profile banners (`1500×500`) |
+| Social Banner (PNG) | [`social-banner.png`](social-banner.png) | Ready-to-upload X and Bluesky profile banner (`1500×500`) |
+| YouTube Banner (SVG) | [`youtube-banner.svg`](youtube-banner.svg) | Editable vector source for YouTube channel banner (`2560×1440`, `1546×423` safe zone) |
+| YouTube Banner (PNG) | [`youtube-banner.png`](youtube-banner.png) | Ready-to-upload YouTube channel banner (`2560×1440`) |
 
 ---
 
