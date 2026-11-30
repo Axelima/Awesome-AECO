@@ -27,6 +27,9 @@ ENTRY_TITLE_RE = re.compile(r"^- \*\*(.+?)\*\*$")
 GITHUB_RE = re.compile(r"GitHub: \[([^\]]+)\]\((https://github\.com/[^)\s]+)\)")
 WEBSITE_RE = re.compile(r"Website: \[([^\]]+)\]\((https?://[^)\s]+)\)")
 REPO_SLUG_RE = re.compile(r"^https://github\.com/([^/]+)/([^/#?]+)$")
+# A project that lives in a sub-folder of a larger repository (e.g. Bonsai inside IfcOpenShell).
+REPO_TREE_RE = re.compile(r"^https://github\.com/([^/]+)/([^/#?]+)/tree/[^/]+/(.+)$")
+LICENSE_OVERRIDES_PATH = Path(__file__).resolve().parent.parent / "data" / "license-overrides.json"
 
 TAG_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("IFC", re.compile(r"\bifc(?:2x3|4|4x3)?\b", re.I)),
@@ -103,10 +106,15 @@ def parse_readme(readme_path: Path) -> list[dict[str, Any]]:
             website_url = web_match.group(2) if web_match else None
 
             github_repo = None
+            github_subpath = None
             if github_url:
                 slug_match = REPO_SLUG_RE.match(github_url.rstrip("/"))
+                tree_match = REPO_TREE_RE.match(github_url.rstrip("/"))
                 if slug_match:
                     github_repo = f"{slug_match.group(1)}/{slug_match.group(2)}"
+                elif tree_match:
+                    github_repo = f"{tree_match.group(1)}/{tree_match.group(2)}"
+                    github_subpath = tree_match.group(3)
 
             entries.append(
                 {
@@ -117,6 +125,7 @@ def parse_readme(readme_path: Path) -> list[dict[str, Any]]:
                     "website": website_url,
                     "github_url": github_url,
                     "github_repo": github_repo,
+                    "github_subpath": github_subpath,
                     "tags": infer_tags(name, current_section, description),
                     "github": None,
                 }
@@ -156,12 +165,54 @@ def fetch_github_repo(repo: str, token: str | None) -> dict[str, Any] | None:
                 "pushed_at": data.get("pushed_at"),
                 "default_branch": data.get("default_branch"),
                 "homepage": data.get("homepage") or None,
+                "license_url": fetch_license_url(repo, headers),
                 "error": None,
             }
     except urllib.error.HTTPError as exc:
         return {"error": f"HTTP {exc.code}"}
     except Exception as exc:  # noqa: BLE001
         return {"error": str(exc)}
+
+
+def fetch_license_url(repo: str, headers: dict[str, str]) -> str | None:
+    """URL of the repository's own licence file, as detected by GitHub (None if there is none)."""
+    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/license", headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return json.loads(resp.read().decode("utf-8")).get("html_url")
+    except Exception:  # noqa: BLE001  (404 = no licence file GitHub can find)
+        return None
+
+
+def load_license_overrides() -> dict[str, dict[str, Any]]:
+    """Curated licence facts for entries GitHub cannot classify. See data/license-overrides.json."""
+    if not LICENSE_OVERRIDES_PATH.exists():
+        return {}
+    data = json.loads(LICENSE_OVERRIDES_PATH.read_text(encoding="utf-8"))
+    return {k: v for k, v in data.items() if not k.startswith("_")}
+
+
+def resolve_license(entry: dict[str, Any], override: dict[str, Any] | None) -> None:
+    """Set the top-level licence fields: a curated override wins over GitHub's detection."""
+    gh = entry.get("github") or {}
+    if override:
+        entry["license"] = override["license"]
+        entry["license_spdx"] = override.get("spdx")
+        entry["license_url"] = override.get("url") or gh.get("license_url")
+        entry["license_note"] = override.get("note")
+        entry["license_source"] = "curated"
+    elif gh.get("license"):
+        entry["license"] = gh["license"]
+        entry["license_spdx"] = gh["license"]
+        entry["license_url"] = gh.get("license_url")
+        entry["license_note"] = None
+        entry["license_source"] = "github"
+    else:
+        entry["license"] = None
+        entry["license_spdx"] = None
+        entry["license_url"] = gh.get("license_url")
+        entry["license_note"] = None
+        entry["license_source"] = None
 
 
 def load_previous_catalog(output_path: Path) -> dict[str, dict[str, Any]]:
@@ -225,6 +276,13 @@ def main() -> int:
             if had_error:
                 error_count += 1
 
+    overrides = load_license_overrides()
+    unknown = sorted(set(overrides) - {e["id"] for e in entries})
+    if unknown:
+        print(f"warning: license overrides for unknown ids: {', '.join(unknown)}", file=sys.stderr)
+    for entry in entries:
+        resolve_license(entry, overrides.get(entry["id"]))
+
     # Mark newly added entries relative to previous snapshot
     prev_ids = set(previous.keys())
     for entry in entries:
@@ -236,7 +294,7 @@ def main() -> int:
             categories.append(entry["category"])
 
     catalog = {
-        "schema_version": 1,
+        "schema_version": 2,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
         "license": "CC-BY-4.0",
