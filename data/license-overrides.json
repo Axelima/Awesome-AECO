@@ -228,5 +228,30 @@
     "url": "https://www.hec.usace.army.mil/software/terms_and_conditions.aspx",
     "note": "Free to use and redistribute, but modification and reverse engineering are prohibited and the source is not published: not open source.",
     "checked": "2026-11-30"
+  },
+  "bcf-xml": {
+    "license": "CC BY-ND 4.0",
+    "spdx": "CC-BY-ND-4.0",
+    "checked": "2026-12-01"
+  },
+  "bcf-api": {
+    "license": "CC BY-ND 4.0",
+    "spdx": "CC-BY-ND-4.0",
+    "checked": "2026-12-01"
+  },
+  "bimrocket": {
+    "license": "EUPL-1.1 or LGPL-3.0",
+    "spdx": "EUPL-1.1 OR LGPL-3.0-or-later",
+    "checked": "2026-12-01"
+  },
+  "planit": {
+    "license": "AGPL-3.0",
+    "spdx": "AGPL-3.0-only",
+    "checked": "2026-12-01"
+  },
+  "ddc-cwicr": {
+    "license": "CC BY-NC 4.0 (data; dual-licensed)",
+    "note": "Cost datasets are licensed CC BY-NC 4.0 (non-commercial use only; commercial use requires a separate licence from DataDrivenConstruction).",
+    "checked": "2026-12-01"
   }
 }
