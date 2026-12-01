@@ -45,7 +45,7 @@ body:
         - AI & Automation for AECO
         - Digital Twins
         - GIS & Mapping
-        - Project Management
+        - Project Management & Scheduling
         - Cost Estimation & Quantity Takeoff
     validations:
       required: true

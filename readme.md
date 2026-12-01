@@ -28,7 +28,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   - [AI \& Automation for AECO](#ai--automation-for-aeco)
   - [Digital Twins](#digital-twins)
   - [GIS \& Mapping](#gis--mapping)
-  - [Project Management](#project-management)
+  - [Project Management \& Scheduling](#project-management--scheduling)
   - [Cost Estimation \& Quantity Takeoff](#cost-estimation--quantity-takeoff)
   - [Sample Models \& Datasets](#sample-models--datasets)
   - [FAQ](#faq)
@@ -191,6 +191,14 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **BimDown**
   Open, plain-text BIM format representing a building as a folder of CSV tables and GeoJSON geometry per level.
   *Website: [bim.jouledown.com](https://bim.jouledown.com/) · GitHub: [NovaShang/BimDown](https://github.com/NovaShang/BimDown)*
+
+- **BCF-XML**
+  buildingSMART file-based XML specification for the BIM Collaboration Format, used to exchange model issues, viewpoints, and comments across BIM tools.
+  *GitHub: [buildingSMART/BCF-XML](https://github.com/buildingSMART/BCF-XML)*
+
+- **BCF-API**
+  buildingSMART REST API specification for server-based BIM Collaboration Format issue management and OpenCDE workflows.
+  *GitHub: [buildingSMART/BCF-API](https://github.com/buildingSMART/BCF-API)*
 
 ## CAD (Computer-Aided Design)
 
@@ -1000,7 +1008,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Desktop app for macOS and Windows that plans single and double grid photogrammetry flights for DJI Fly drones and exports them as WPML KMZ missions, used for site, excavation and stockpile surveys. Free to use; an optional paid Pro license adds terrain following and battery splitting.
   *Website: [anleggtech.no](https://www.anleggtech.no/en/mini5planner)*
 
-## Project Management
+## Project Management & Scheduling
 
 - **OpenProject**
   Collaborative project management tool with Gantt charts, Agile workflows, and BIM integration.
@@ -1017,6 +1025,58 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **Vynoriq XER Viewer**
   Free, open-source viewer for Primavera P6 .xer schedules that runs in the browser, with a Gantt chart, critical path and float, a DCMA 14-point style check and a compare of two updates. Files are not uploaded.
   *Website: [vynoriq.com](https://vynoriq.com/tools/xer-viewer/) · GitHub: [vynoriq/free-tools](https://github.com/vynoriq/free-tools/tree/HEAD/suite/src/tools/xer-viewer)*
+
+- **MPXJ**
+  Open-source library (Java, Python, .NET, and Ruby) for reading and writing project schedules across Primavera P6 (.xer, .pmxml), Microsoft Project (.mpp, .mspdi), and Asta Powerproject, including CPM scheduling and cost roll-ups.
+  *Website: [mpxj.org](https://www.mpxj.org/) · GitHub: [joniles/mpxj](https://github.com/joniles/mpxj)*
+
+- **GanttProject**
+  Cross-platform desktop project scheduling application with task hierarchies, dependencies, milestones, baselines, resource load charts, PERT diagrams, and Microsoft Project import/export.
+  *Website: [ganttproject.biz](https://www.ganttproject.biz/) · GitHub: [bardsoftware/ganttproject](https://github.com/bardsoftware/ganttproject)*
+
+- **BIMROCKET**
+  Open-source web platform for BIM project management with IFC model viewing, editing, measurements, model comparison, and BCF issue storage.
+  *Website: [bimrocket.org](https://bimrocket.org/) · GitHub: [bimrocket/bimrocket](https://github.com/bimrocket/bimrocket)*
+
+- **PyP6Xer**
+  Python library for parsing, analyzing, and manipulating Oracle Primavera P6 .xer schedule files, including WBS, activities, relationships, calendars, resources, and float checks.
+  *GitHub: [HassanEmam/PyP6Xer](https://github.com/HassanEmam/PyP6Xer)*
+
+- **xerparser**
+  Lightweight Python library that parses Oracle Primavera P6 .xer exports into structured Python objects.
+  *GitHub: [jjCode01/xerparser](https://github.com/jjCode01/xerparser)*
+
+- **Open PDF Studio**
+  Open-source Rust-backed PDF viewer and editor for construction drawings, featuring markups, calibrated scale measurements, revision comparison, and CAD import across desktop, mobile, and browser.
+  *Website: [open-pdf-studio.open-aec.com](https://open-pdf-studio.open-aec.com/) · GitHub: [OpenAEC-Foundation/open-pdf-studio](https://github.com/OpenAEC-Foundation/open-pdf-studio)*
+
+- **SafetIbase**
+  Open-source system for identifying, managing, and communicating health and safety hazards across construction projects.
+  *GitHub: [safetibase/safetibase](https://github.com/safetibase/safetibase)*
+
+- **Planit**
+  Browser-based project scheduling tool built around dependency-driven scheduling, recalculating tasks, calendars, and resources dynamically on a Gantt timeline.
+  *Website: [zgm4z.github.io](https://zgm4z.github.io/planit/) · GitHub: [zgm4z/planit](https://github.com/zgm4z/planit)*
+
+- **PyP6Xer MCP Server**
+  Model Context Protocol server for analyzing Primavera P6 .xer schedules, exposing critical path, earned value, float, and schedule quality checks to AI agents.
+  *GitHub: [paulieb89/pyp6xer-mcp](https://github.com/paulieb89/pyp6xer-mcp)*
+
+- **MCP for Primavera P6**
+  Local Model Context Protocol server connecting AI assistants to Oracle Primavera P6 Professional databases for critical path analysis, DCMA 14-point checks, and what-if scenarios.
+  *Website: [mcp-for-primavera-p6.pages.dev](https://mcp-for-primavera-p6.pages.dev/) · GitHub: [nizarhamza/p6-mcp](https://github.com/nizarhamza/p6-mcp)*
+
+- **Horizun Project MCP**
+  Model Context Protocol server for Microsoft Project schedules that runs without Java or a Microsoft Project install, providing a CPM engine, DCMA 14-point assessments, and a 4D BIM bridge.
+  *GitHub: [HorizunGroup/horizun-msproject-mcp](https://github.com/HorizunGroup/horizun-msproject-mcp)*
+
+- **CPP Lens Viewer**
+  Browser-based viewer for Oracle Primavera P6 .xer schedules covering WBS, activities, relationships, and working-day calendars.
+  *Website: [criticalpathpartners.ca](https://criticalpathpartners.ca/viewer/) · GitHub: [danafitkowski/cpp-lens-viewer](https://github.com/danafitkowski/cpp-lens-viewer)*
+
+- **SiteKeep**
+  Self-hosted, ISO 19650-aligned Common Data Environment (CDE) for construction projects, managing documents, BIM models, BCF issues, and approval workflows.
+  *Website: [sitekeep.org](https://www.sitekeep.org/) · GitHub: [sitekeephq/sitekeep](https://github.com/sitekeephq/sitekeep)*
 
 ## Cost Estimation & Quantity Takeoff
 
@@ -1067,6 +1127,38 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **HVAC Sizing Tools**
   Free US screening calculators for heat pump and mini-split size, airflow, duct diameter, water heater first-hour rating and replacement cost ranges, each showing the formula with the entered values. Results are planning estimates, not a Manual J load calculation.
   *Website: [hvac-calculators.vercel.app](https://hvac-calculators.vercel.app/)*
+
+- **DDC CWICR**
+  Open multilingual construction cost database containing over 55,000 work items and 27,000 resources across 30 regions, structured for 5D BIM cost pipelines and semantic search.
+  *GitHub: [datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR](https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR)*
+
+- **GEstimator**
+  Open-source desktop software for preparing quantity and cost estimates for civil and electrical works, including schedule-of-rates management and detailed rate analysis.
+  *Website: [manuvarkey.github.io](https://manuvarkey.github.io/GEstimator/) · GitHub: [manuvarkey/GEstimator](https://github.com/manuvarkey/GEstimator)*
+
+- **IngePresupuestos**
+  Open-source civil engineering budgeting software featuring unit price analysis (ACU), critical-path Gantt charts, MS Project round-trip, and project cost control.
+  *Website: [ingepresupuestos.com](https://ingepresupuestos.com/) · GitHub: [ingelibre/ingepresupuestos](https://github.com/ingelibre/ingepresupuestos)*
+
+- **Open Calc Studio**
+  Open-source construction cost estimating software for desktop and browser by the OpenAEC Foundation, supporting supplier price libraries, BC3 measurement lines, and formula evaluation.
+  *Website: [open-calc-studio.open-aec.com](https://open-calc-studio.open-aec.com/) · GitHub: [OpenAEC-Foundation/open-calc-studio](https://github.com/OpenAEC-Foundation/open-calc-studio)*
+
+- **TakeoffCraft**
+  Open-source quantity takeoff and estimating tool for calibrated linear, area, and count measurements from PDF plans with assemblies and cost exports.
+  *Website: [getcadcraft.com](https://getcadcraft.com/apps/takeoffcraft) · GitHub: [getcadcraft/takeoffcraft](https://github.com/getcadcraft/takeoffcraft)*
+
+- **pdf2takeoff**
+  Browser-based construction quantity takeoff for PDF drawings, scans, and DXF files with scale calibration, symbol auto-counting, Excel export, Bluebeam-compatible markups, and an MCP server. Files are not uploaded.
+  *Website: [pdf2takeoff.com](https://pdf2takeoff.com/) · GitHub: [ajflow/pdf2takeoff](https://github.com/ajflow/pdf2takeoff)*
+
+- **PyCostEstimates**
+  pyRevit extension that automates quantity takeoff, material costing, and Bill of Quantities (BOQ) generation directly inside Autodesk Revit.
+  *GitHub: [SwanaWJ/pyrevit-CostEstimates.extension](https://github.com/SwanaWJ/pyrevit-CostEstimates.extension)*
+
+- **qto**
+  Open-source CLI for IFC quantity takeoff with pluggable cost classification mappings including UniFormat, MasterFormat, NRM, and OmniClass.
+  *GitHub: [aec-platform/qto](https://github.com/aec-platform/qto)*
 
 ## Sample Models & Datasets
 

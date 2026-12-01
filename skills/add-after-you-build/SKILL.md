@@ -35,7 +35,7 @@ When a developer finishes building or releasing a public tool for Architecture, 
      - `AI & Automation for AECO`
      - `Digital Twins`
      - `GIS & Mapping`
-     - `Project Management`
+     - `Project Management & Scheduling`
      - `Cost Estimation & Quantity Takeoff`
    - **Description:** One or two factual sentences describing what the tool does and why it is useful for AECO, ending with a period. Base it strictly on the project's own README/code; avoid marketing language, emojis, and superlatives like "best" or "leading".
 
