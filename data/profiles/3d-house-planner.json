@@ -1,0 +1,89 @@
+{
+  "$schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
+  "@context": "https://awesome-aeco.org/schemas/context/v0.1.jsonld",
+  "@type": [
+    "SoftwareApplication"
+  ],
+  "schema_version": "0.1",
+  "id": "3d-house-planner",
+  "name": "3D House Planner",
+  "summary": "Free browser-based 2D/3D floor planner for houses and apartments with a furniture catalog, IFC import and export to IFC, GLB, OBJ, STL, DXF, SVG and PNG.",
+  "links": {
+    "homepage": "https://www.3dhouseplanner.com/",
+    "repository": null
+  },
+  "licensing": {
+    "spdx": null,
+    "pricing_model": "free",
+    "osi_approved": false,
+    "source": "vendor"
+  },
+  "system": {
+    "form_factor": [
+      "web-app"
+    ],
+    "deployment": [
+      "cloud-saas"
+    ],
+    "interfaces": [
+      "web-ui"
+    ]
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "runtimes": [
+      "Modern browser with WebGL"
+    ]
+  },
+  "features": {
+    "capabilities": [
+      "bim-authoring",
+      "cad-drafting",
+      "format-conversion"
+    ],
+    "highlights": [
+      "Interactive 2D/3D residential floor planning in the browser",
+      "Built-in furniture catalog and real-time 3D preview"
+    ]
+  },
+  "io": {
+    "reads": [
+      "IFC"
+    ],
+    "writes": [
+      "IFC",
+      "GLB",
+      "OBJ",
+      "STL",
+      "DXF",
+      "SVG",
+      "PNG"
+    ]
+  },
+  "domain": {
+    "aeco": {
+      "category": "BIM (Building Information Modeling)",
+      "disciplines": [
+        "architecture"
+      ],
+      "lifecycle_stages": [
+        "planning",
+        "concept-design"
+      ],
+      "bim_dimensions": [
+        "2D",
+        "3D"
+      ],
+      "openbim_standards": [
+        "IFC"
+      ]
+    }
+  },
+  "provenance": {
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "enrichment_source": "maintainer"
+  }
+}

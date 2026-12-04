@@ -30,6 +30,9 @@ REPO_SLUG_RE = re.compile(r"^https://github\.com/([^/]+)/([^/#?]+)$")
 # A project that lives in a sub-folder of a larger repository (e.g. Bonsai inside IfcOpenShell).
 REPO_TREE_RE = re.compile(r"^https://github\.com/([^/]+)/([^/#?]+)/tree/[^/]+/(.+)$")
 LICENSE_OVERRIDES_PATH = Path(__file__).resolve().parent.parent / "data" / "license-overrides.json"
+DEFAULT_PROFILES_DIR = Path(__file__).resolve().parent.parent / "data" / "profiles"
+TOOL_SCHEMA_URL = "https://awesome-aeco.org/schemas/tool/v0.1.json"
+PROFILE_SECTIONS = ("system", "requirements", "features", "io", "domain", "provenance")
 
 TAG_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("IFC", re.compile(r"\bifc(?:2x3|4|4x3)?\b", re.I)),
@@ -215,6 +218,89 @@ def resolve_license(entry: dict[str, Any], override: dict[str, Any] | None) -> N
         entry["license_source"] = None
 
 
+def fetch_upstream_profile(
+    repo: str,
+    default_branch: str | None,
+    subpath: str | None,
+    token: str | None,
+) -> dict[str, Any] | None:
+    """Fetch an upstream .aeco-tool.json manifest from a GitHub repo if present."""
+    branch = default_branch or "main"
+    candidates: list[str] = []
+    if subpath:
+        candidates.append(f"{subpath.strip('/')}/.aeco-tool.json")
+    candidates.append(".aeco-tool.json")
+
+    headers = {"User-Agent": "awesome-aeco-catalog-builder"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+
+    for rel_path in candidates:
+        url = f"https://raw.githubusercontent.com/{repo}/{branch}/{rel_path}"
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                if isinstance(data, dict):
+                    return data
+        except Exception:  # noqa: BLE001  (404 = repo has no .aeco-tool.json)
+            continue
+    return None
+
+
+def load_local_profiles(profiles_dir: Path) -> dict[str, dict[str, Any]]:
+    """Load local SoftwareToolProfile JSON files from data/profiles/<id>.json."""
+    if not profiles_dir.exists():
+        return {}
+    profiles: dict[str, dict[str, Any]] = {}
+    for path in sorted(profiles_dir.glob("*.json")):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception as exc:  # noqa: BLE001
+            print(f"warning: skipping invalid profile {path}: {exc}", file=sys.stderr)
+            continue
+        if isinstance(data, dict):
+            profile_id = data.get("id") or path.stem
+            profiles[str(profile_id)] = data
+    return profiles
+
+
+def compact_profile(raw: dict[str, Any], source: str) -> dict[str, Any]:
+    """Extract structured profile sections for embedding in catalog.json."""
+    out: dict[str, Any] = {"source": source}
+    for section in PROFILE_SECTIONS:
+        val = raw.get(section)
+        if val:
+            out[section] = val
+    return out
+
+
+def merge_profiles(
+    upstream: dict[str, Any] | None,
+    local: dict[str, Any] | None,
+) -> dict[str, Any] | None:
+    """Merge upstream .aeco-tool.json with local data/profiles/<id>.json (local wins)."""
+    if not upstream and not local:
+        return None
+    if upstream and not local:
+        return compact_profile(upstream, "upstream")
+    if local and not upstream:
+        return compact_profile(local, "local")
+
+    assert upstream is not None and local is not None
+    merged: dict[str, Any] = {}
+    for section in PROFILE_SECTIONS:
+        up_sec = upstream.get(section)
+        loc_sec = local.get(section)
+        if isinstance(up_sec, dict) and isinstance(loc_sec, dict):
+            merged[section] = {**up_sec, **loc_sec}
+        elif loc_sec is not None:
+            merged[section] = loc_sec
+        elif up_sec is not None:
+            merged[section] = up_sec
+    return compact_profile(merged, "merged")
+
+
 def load_previous_catalog(output_path: Path) -> dict[str, dict[str, Any]]:
     if not output_path.exists():
         return {}
@@ -229,16 +315,24 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Build enriched data/catalog.json from readme.md")
     parser.add_argument("--readme", type=Path, default=Path("readme.md"))
     parser.add_argument("--output", type=Path, default=Path("data/catalog.json"))
+    parser.add_argument("--profiles-dir", type=Path, default=DEFAULT_PROFILES_DIR)
     parser.add_argument("--skip-github", action="store_true", help="Skip GitHub API enrichment")
+    parser.add_argument(
+        "--harvest-profiles",
+        action="store_true",
+        help="Also fetch upstream .aeco-tool.json manifests from GitHub repositories",
+    )
     parser.add_argument("--workers", type=int, default=8, help="Concurrent GitHub API workers")
     args = parser.parse_args()
 
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     previous = load_previous_catalog(args.output)
+    local_profiles = load_local_profiles(args.profiles_dir)
     entries = parse_readme(args.readme)
 
     enriched_count = 0
     error_count = 0
+    upstream_profiles: dict[str, dict[str, Any]] = {}
 
     def enrich_entry(entry: dict[str, Any]) -> tuple[bool, bool]:
         prev = previous.get(entry["id"])
@@ -246,9 +340,15 @@ def main() -> int:
         prev_stars = prev_gh.get("stars")
 
         if args.skip_github or not entry["github_repo"]:
-            if prev_gh and not args.skip_github:
+            if prev_gh and entry["github_repo"]:
                 entry["github"] = prev_gh
-            return (False, False)
+                entry["tags"] = infer_tags(
+                    entry["name"],
+                    entry["category"],
+                    entry["description"],
+                    prev_gh.get("topics"),
+                )
+            return (bool(prev_gh and entry["github_repo"]), False)
 
         gh_data = fetch_github_repo(entry["github_repo"], token)
         if gh_data and not gh_data.get("error"):
@@ -262,6 +362,15 @@ def main() -> int:
                 entry["description"],
                 gh_data.get("topics"),
             )
+            if args.harvest_profiles:
+                upstream = fetch_upstream_profile(
+                    entry["github_repo"],
+                    gh_data.get("default_branch"),
+                    entry.get("github_subpath"),
+                    token,
+                )
+                if upstream:
+                    upstream_profiles[entry["id"]] = upstream
             return (True, False)
 
         merged = dict(prev_gh) if prev_gh else {}
@@ -280,8 +389,16 @@ def main() -> int:
     unknown = sorted(set(overrides) - {e["id"] for e in entries})
     if unknown:
         print(f"warning: license overrides for unknown ids: {', '.join(unknown)}", file=sys.stderr)
+    unknown_profiles = sorted(set(local_profiles) - {e["id"] for e in entries})
+    if unknown_profiles:
+        print(f"warning: local profiles for unknown ids: {', '.join(unknown_profiles)}", file=sys.stderr)
+
     for entry in entries:
         resolve_license(entry, overrides.get(entry["id"]))
+        entry["profile"] = merge_profiles(
+            upstream_profiles.get(entry["id"]),
+            local_profiles.get(entry["id"]),
+        )
 
     # Mark newly added entries relative to previous snapshot
     prev_ids = set(previous.keys())
@@ -293,8 +410,11 @@ def main() -> int:
         if entry["category"] not in categories:
             categories.append(entry["category"])
 
+    profiled_count = sum(1 for e in entries if e.get("profile"))
+
     catalog = {
-        "schema_version": 2,
+        "schema_version": 3,
+        "tool_schema": TOOL_SCHEMA_URL,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
         "license": "CC-BY-4.0",
@@ -304,6 +424,7 @@ def main() -> int:
             "github_repos": sum(1 for e in entries if e["github_repo"]),
             "enriched_repos": enriched_count,
             "archived_repos": sum(1 for e in entries if (e.get("github") or {}).get("archived")),
+            "profiled_entries": profiled_count,
             "fetch_errors": error_count,
         },
         "categories": categories,
@@ -314,7 +435,8 @@ def main() -> int:
     args.output.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(
         f"Wrote {args.output}: {len(entries)} entries across {len(categories)} categories "
-        f"(enriched={enriched_count}, archived={catalog['stats']['archived_repos']}, errors={error_count})."
+        f"(enriched={enriched_count}, profiled={profiled_count}, "
+        f"archived={catalog['stats']['archived_repos']}, errors={error_count})."
     )
     return 0
 

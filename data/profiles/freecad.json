@@ -1,0 +1,79 @@
+{
+  "$schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
+  "@context": "https://awesome-aeco.org/schemas/context/v0.1.jsonld",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "schema_version": "0.1",
+  "id": "freecad",
+  "name": "FreeCAD",
+  "summary": "Free, open-source parametric 3D CAD modeler with a modular architecture. Includes an Arch Workbench for BIM and supports exporting to IFC, DWG, and STEP.",
+  "links": {
+    "homepage": "https://www.freecad.org",
+    "repository": "https://github.com/FreeCAD/FreeCAD"
+  },
+  "licensing": {
+    "spdx": "LGPL-2.1",
+    "label": "LGPL-2.1",
+    "url": "https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE",
+    "pricing_model": "open-source",
+    "osi_approved": true,
+    "note": null,
+    "source": "github"
+  },
+  "system": {
+    "form_factor": [
+      "library"
+    ],
+    "deployment": [
+      "local"
+    ],
+    "programming_languages": [
+      "C++"
+    ],
+    "interfaces": [
+      "cpp-api"
+    ]
+  },
+  "features": {
+    "capabilities": [
+      "cad-drafting",
+      "parametric-modeling",
+      "geometry-kernel"
+    ]
+  },
+  "domain": {
+    "aeco": {
+      "category": "CAD (Computer-Aided Design)",
+      "disciplines": [
+        "architecture",
+        "cross-discipline"
+      ],
+      "lifecycle_stages": [
+        "concept-design",
+        "detailed-design"
+      ],
+      "bim_dimensions": [
+        "2D",
+        "3D"
+      ],
+      "openbim_standards": [
+        "IFC"
+      ]
+    }
+  },
+  "provenance": {
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "enrichment_source": "automated-repo"
+  },
+  "io": {
+    "reads": [
+      "IFC",
+      "DWG",
+      "DXF",
+      "STEP"
+    ]
+  }
+}

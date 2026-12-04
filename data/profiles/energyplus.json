@@ -1,0 +1,72 @@
+{
+  "$schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
+  "@context": "https://awesome-aeco.org/schemas/context/v0.1.jsonld",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "schema_version": "0.1",
+  "id": "energyplus",
+  "name": "EnergyPlus",
+  "summary": "The DOE's flagship whole-building energy simulation engine. Models heating/cooling loads, HVAC systems, and energy consumption.",
+  "links": {
+    "homepage": "https://energyplus.net",
+    "repository": "https://github.com/NatLabRockies/EnergyPlus"
+  },
+  "licensing": {
+    "spdx": null,
+    "label": "BSD-style (EnergyPlus licence)",
+    "url": "https://github.com/NatLabRockies/EnergyPlus/blob/develop/LICENSE.txt",
+    "pricing_model": null,
+    "osi_approved": null,
+    "note": null,
+    "source": "curated"
+  },
+  "system": {
+    "form_factor": [
+      "library"
+    ],
+    "deployment": [
+      "local"
+    ],
+    "programming_languages": [
+      "C++"
+    ],
+    "interfaces": [
+      "cpp-api"
+    ]
+  },
+  "features": {
+    "capabilities": [
+      "energy-simulation"
+    ]
+  },
+  "domain": {
+    "aeco": {
+      "category": "Simulation & Analysis",
+      "disciplines": [
+        "structural",
+        "mep",
+        "sustainability-energy"
+      ],
+      "lifecycle_stages": [
+        "concept-design",
+        "detailed-design",
+        "engineering"
+      ],
+      "bim_dimensions": [
+        "3D"
+      ]
+    }
+  },
+  "provenance": {
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "enrichment_source": "automated-repo"
+  },
+  "io": {
+    "reads": [
+      "IDF"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
+  "@context": "https://awesome-aeco.org/schemas/context/v0.1.jsonld",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "schema_version": "0.1",
+  "id": "ifclca",
+  "name": "IfcLCA",
+  "summary": "Open-source application that analyzes building life-cycle impacts from IFC models using environmental impact data and exports results back into IFC.",
+  "links": {
+    "homepage": "https://ifclca.com/",
+    "repository": "https://github.com/IfcLCA/IfcLCA"
+  },
+  "licensing": {
+    "spdx": "AGPL-3.0",
+    "label": "AGPL-3.0",
+    "url": "https://github.com/IfcLCA/IfcLCA/blob/main/LICENSE",
+    "pricing_model": "open-source",
+    "osi_approved": true,
+    "note": null,
+    "source": "github"
+  },
+  "system": {
+    "form_factor": [
+      "desktop-app"
+    ],
+    "deployment": [
+      "local"
+    ],
+    "programming_languages": [
+      "TypeScript"
+    ],
+    "interfaces": [
+      "gui",
+      "js-ts-api"
+    ]
+  },
+  "features": {
+    "capabilities": [
+      "lca-carbon"
+    ]
+  },
+  "domain": {
+    "aeco": {
+      "category": "Energy & Sustainability",
+      "disciplines": [
+        "sustainability-energy",
+        "mep"
+      ],
+      "lifecycle_stages": [
+        "concept-design",
+        "detailed-design",
+        "operations"
+      ],
+      "bim_dimensions": [
+        "6D"
+      ],
+      "openbim_standards": [
+        "IFC"
+      ]
+    }
+  },
+  "provenance": {
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "enrichment_source": "automated-repo"
+  },
+  "io": {
+    "reads": [
+      "IFC"
+    ]
+  }
+}

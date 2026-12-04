@@ -1,0 +1,109 @@
+{
+  "$schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
+  "@context": "https://awesome-aeco.org/schemas/context/v0.1.jsonld",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "schema_version": "0.1",
+  "id": "pyrevit",
+  "name": "pyRevit",
+  "summary": "A rapid-development environment for Autodesk Revit. Lets users create custom tools in IronPython or CPython with an extensive API.",
+  "links": {
+    "homepage": "https://www.pyrevitlabs.io/",
+    "repository": "https://github.com/pyrevitlabs/pyRevit",
+    "documentation": "https://pyrevitlabs.notion.site/"
+  },
+  "licensing": {
+    "spdx": "GPL-3.0-only",
+    "label": "GPL-3.0",
+    "url": "https://github.com/pyrevitlabs/pyRevit/blob/develop/LICENSE.txt",
+    "pricing_model": "open-source",
+    "osi_approved": true,
+    "source": "github"
+  },
+  "system": {
+    "form_factor": [
+      "plugin",
+      "cli",
+      "sdk"
+    ],
+    "deployment": [
+      "local"
+    ],
+    "architecture_notes": "Revit add-in hosting IronPython and CPython engines with a CLI for enterprise extension deployment and telemetry.",
+    "programming_languages": [
+      "Python",
+      "C#"
+    ],
+    "interfaces": [
+      "gui",
+      "cli",
+      "python-api",
+      "dotnet-api"
+    ],
+    "extends": [
+      {
+        "host": "Autodesk Revit",
+        "versions": ">=2019"
+      }
+    ]
+  },
+  "requirements": {
+    "os": [
+      "windows"
+    ],
+    "runtimes": [
+      ".NET Framework / .NET 8 (per Revit version)"
+    ],
+    "external_dependencies": [
+      "Autodesk Revit"
+    ]
+  },
+  "features": {
+    "capabilities": [
+      "scripting-environment",
+      "workflow-automation"
+    ],
+    "highlights": [
+      "Zero-compile Python scripting directly inside Autodesk Revit",
+      "Dynamic ribbon UI generation from folder conventions",
+      "CLI for managing deployments, attachments, and telemetry"
+    ]
+  },
+  "io": {
+    "reads": [
+      "RVT"
+    ],
+    "writes": [
+      "RVT",
+      "PDF",
+      "DWG"
+    ]
+  },
+  "domain": {
+    "aeco": {
+      "category": "Revit Plugins & Extensions",
+      "disciplines": [
+        "architecture",
+        "structural",
+        "mep",
+        "cross-discipline"
+      ],
+      "lifecycle_stages": [
+        "detailed-design",
+        "engineering",
+        "construction"
+      ],
+      "bim_dimensions": [
+        "2D",
+        "3D"
+      ]
+    }
+  },
+  "provenance": {
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "enrichment_source": "maintainer"
+  }
+}

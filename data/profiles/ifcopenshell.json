@@ -1,0 +1,146 @@
+{
+  "$schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
+  "@context": "https://awesome-aeco.org/schemas/context/v0.1.jsonld",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "schema_version": "0.1",
+  "id": "ifcopenshell",
+  "name": "IfcOpenShell",
+  "summary": "Open-source toolkit and geometry engine for buildingSMART IFC files. Enables reading, writing, and modifying BIM models via a C++ library and Python API.",
+  "links": {
+    "homepage": "https://ifcopenshell.org/",
+    "repository": "https://github.com/IfcOpenShell/IfcOpenShell",
+    "documentation": "https://docs.ifcopenshell.org/",
+    "package_registries": [
+      {
+        "ecosystem": "pypi",
+        "identifier": "ifcopenshell",
+        "url": "https://pypi.org/project/ifcopenshell/"
+      },
+      {
+        "ecosystem": "conda",
+        "identifier": "ifcopenshell",
+        "url": "https://anaconda.org/conda-forge/ifcopenshell"
+      }
+    ]
+  },
+  "licensing": {
+    "spdx": "LGPL-3.0-or-later",
+    "label": "LGPL-3.0",
+    "url": "https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.9.0/COPYING",
+    "pricing_model": "open-source",
+    "osi_approved": true,
+    "source": "github"
+  },
+  "system": {
+    "form_factor": [
+      "library",
+      "cli",
+      "sdk"
+    ],
+    "deployment": [
+      "local",
+      "self-hosted"
+    ],
+    "architecture_notes": "C++ core built on OpenCASCADE with SWIG-generated Python bindings; powers Bonsai (BlenderBIM).",
+    "programming_languages": [
+      "C++",
+      "Python"
+    ],
+    "interfaces": [
+      "cpp-api",
+      "python-api",
+      "cli"
+    ],
+    "integrates_with": [
+      "Bonsai",
+      "Blender",
+      "FreeCAD"
+    ]
+  },
+  "requirements": {
+    "os": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "runtimes": [
+      "Python >=3.9"
+    ],
+    "external_dependencies": [
+      "OpenCASCADE (bundled in wheels)"
+    ]
+  },
+  "features": {
+    "capabilities": [
+      "geometry-kernel",
+      "schema-parsing",
+      "format-conversion",
+      "ids-validation",
+      "quantity-takeoff"
+    ],
+    "highlights": [
+      "Read, write, and author IFC2x3, IFC4, and IFC4.3 schemas",
+      "Convert IFC geometry to OBJ, glTF, DAE, STEP, IGES, and SVG",
+      "Built-in IDS validation (IfcTester) and BCF support"
+    ]
+  },
+  "io": {
+    "reads": [
+      "IFC2x3",
+      "IFC4",
+      "IFC4.3",
+      "BCF",
+      "IDS"
+    ],
+    "writes": [
+      "IFC2x3",
+      "IFC4",
+      "IFC4.3",
+      "BCF",
+      "OBJ",
+      "glTF",
+      "STEP",
+      "SVG"
+    ],
+    "validates": [
+      "IFC2x3",
+      "IFC4",
+      "IFC4.3",
+      "IDS"
+    ]
+  },
+  "domain": {
+    "aeco": {
+      "category": "BIM (Building Information Modeling)",
+      "disciplines": [
+        "cross-discipline"
+      ],
+      "lifecycle_stages": [
+        "concept-design",
+        "detailed-design",
+        "engineering",
+        "construction",
+        "operations"
+      ],
+      "bim_dimensions": [
+        "3D",
+        "4D",
+        "5D"
+      ],
+      "openbim_standards": [
+        "IFC",
+        "BCF",
+        "IDS",
+        "bSDD"
+      ]
+    }
+  },
+  "provenance": {
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "enrichment_source": "maintainer"
+  }
+}
