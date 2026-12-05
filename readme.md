@@ -288,7 +288,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **mlightcad CAD Viewer**
   Browser-based DXF and DWG viewer and editor that runs entirely client-side with no backend server required.
-  *Website: [mlightcad.com](https://mlightcad.com/cad-viewer/) · GitHub: [mlightcad/cad-viewer](https://github.com/mlightcad/cad-viewer)*
+  *Website: [mlightcad.com](https://mlightcad.com/cad-viewer.html) · GitHub: [mlightcad/cad-viewer](https://github.com/mlightcad/cad-viewer)*
 
 - **FluidCAD**
   Open-source parametric B-Rep CAD modeling application combining visual and code-driven workflows on OpenCascade.
@@ -610,7 +610,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **Construction R-value Calculator**
   Browser-based calculator for construction R-values of walls, roofs and floors to New Zealand's H1/AS1 6th edition, using the NZS 4214 isothermal planes method and the Appendix E slab-on-ground tables. Shows every calculation step and a section drawing, and exports a PDF report.
-  *Website: [rvalue.ezbuild.co.nz](https://rvalue.ezbuild.co.nz/) · GitHub: [qq624444359/NZ-Construction-R-Value](https://github.com/qq624444359/NZ-Construction-R-Value)*
+  *Website: [rvalue.ezbuild.co.nz](https://rvalue.ezbuild.co.nz/)*
 
 ## Parametric & Computational Design
 
@@ -1094,7 +1094,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **Concrete Estimator Hub Calculators**
   Browser-based and WordPress-embeddable concrete planning calculators for slabs, bags, ready-mix comparison, and job worksheets.
-  *Website: [concreteestimatorhub.com](https://concreteestimatorhub.com/) · GitHub: [xuhp630-bot/concrete-estimator-hub-calculators](https://github.com/xuhp630-bot/concrete-estimator-hub-calculators)*
+  *Website: [concreteestimatorhub.com](https://concreteestimatorhub.com/)*
 
 - **OpenConstructionERP**
   Self-hosted construction ERP with BOQ and cost databases, PDF/CAD/BIM quantity takeoff, estimating, and 4D/5D scheduling.
