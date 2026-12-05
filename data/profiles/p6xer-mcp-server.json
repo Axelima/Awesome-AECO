@@ -1,0 +1,97 @@
+{
+  "$schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
+  "@context": "https://awesome-aeco.org/schemas/context/v0.1.jsonld",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "schema_version": "0.1",
+  "id": "p6xer-mcp-server",
+  "name": "p6xer-mcp-server",
+  "summary": "Local, read-only Model Context Protocol server for analyzing Primavera P6 .xer schedule files. Provides critical path, earned value, resource utilization, the DCMA 14-point assessment and a comparison of two schedule updates to AI assistants.",
+  "links": {
+    "homepage": "https://pypi.org/project/p6xer-mcp-server/",
+    "repository": "https://github.com/awesome-aeco/p6xer-mcp-server",
+    "documentation": "https://github.com/awesome-aeco/p6xer-mcp-server#readme",
+    "package_registries": [
+      {
+        "ecosystem": "pypi",
+        "identifier": "p6xer-mcp-server",
+        "url": "https://pypi.org/project/p6xer-mcp-server/"
+      }
+    ]
+  },
+  "licensing": {
+    "spdx": "MIT",
+    "label": "MIT",
+    "url": "https://github.com/awesome-aeco/p6xer-mcp-server/blob/main/LICENSE",
+    "pricing_model": "open-source",
+    "osi_approved": true,
+    "source": "github"
+  },
+  "system": {
+    "form_factor": [
+      "mcp-server",
+      "cli"
+    ],
+    "deployment": [
+      "local"
+    ],
+    "architecture_notes": "Python MCP server over stdio built on PyP6XER. Reads XER files from local disk; makes no network requests and does not write files.",
+    "programming_languages": [
+      "Python"
+    ],
+    "interfaces": [
+      "mcp",
+      "cli"
+    ],
+    "integrates_with": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "PyP6Xer"
+    ]
+  },
+  "requirements": {
+    "os": [
+      "macos",
+      "linux"
+    ],
+    "runtimes": [
+      "Python >=3.10"
+    ],
+    "external_dependencies": [
+      "PyP6XER",
+      "mcp[cli]"
+    ]
+  },
+  "features": {
+    "capabilities": [
+      "schema-parsing",
+      "ai-agent-tooling"
+    ],
+    "highlights": [
+      "15 read-only tools: critical path, earned value, resource utilization, WBS, relationships and calendars",
+      "DCMA 14-point assessment with pass/fail per metric and offending activities (metric 12 not evaluated; metrics 11, 13 and 14 approximate)",
+      "Compare two XER files: added, removed and changed activities, relationship changes and finish shift",
+      "Synthetic sample schedules and a test suite in the repository"
+    ]
+  },
+  "domain": {
+    "aeco": {
+      "category": "Project Management & Scheduling",
+      "disciplines": [
+        "construction-management"
+      ],
+      "lifecycle_stages": [
+        "planning",
+        "construction"
+      ]
+    }
+  },
+  "provenance": {
+    "status": "active",
+    "last_verified": "2026-12-05",
+    "enrichment_source": "maintainer"
+  }
+}

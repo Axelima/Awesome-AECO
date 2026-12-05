@@ -1078,6 +1078,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Self-hosted, ISO 19650-aligned Common Data Environment (CDE) for construction projects, managing documents, BIM models, BCF issues, and approval workflows.
   *Website: [sitekeep.org](https://www.sitekeep.org/) · GitHub: [sitekeephq/sitekeep](https://github.com/sitekeephq/sitekeep)*
 
+- **p6xer-mcp-server**
+  Local, read-only Model Context Protocol server for analyzing Primavera P6 .xer schedule files, covering critical path, earned value, resource utilization, the DCMA 14-point assessment and a comparison of two schedule updates.
+  *GitHub: [awesome-aeco/p6xer-mcp-server](https://github.com/awesome-aeco/p6xer-mcp-server)*
+
 ## Cost Estimation & Quantity Takeoff
 
 - **BidWright**
