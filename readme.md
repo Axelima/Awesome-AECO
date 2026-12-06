@@ -200,6 +200,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   buildingSMART REST API specification for server-based BIM Collaboration Format issue management and OpenCDE workflows.
   *GitHub: [buildingSMART/BCF-API](https://github.com/buildingSMART/BCF-API)*
 
+- **ifc-neo4j-quality-checks**
+  Imports an IFC model into Neo4j, runs eight Cypher data-quality checks, exports CSV evidence and presents the results in a Streamlit app.
+  *GitHub: [awesome-aeco/ifc-neo4j-quality-checks](https://github.com/awesome-aeco/ifc-neo4j-quality-checks)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
