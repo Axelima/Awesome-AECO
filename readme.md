@@ -204,6 +204,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Imports an IFC model into Neo4j, runs eight Cypher data-quality checks, exports CSV evidence and presents the results in a Streamlit app.
   *GitHub: [awesome-aeco/ifc-neo4j-quality-checks](https://github.com/awesome-aeco/ifc-neo4j-quality-checks)*
 
+- **aeco-3d-viewer**
+  Browser viewer for GLB meshes and Gaussian splats (PLY, SPZ) that opens local files or models passed in the URL, with no build step.
+  *GitHub: [awesome-aeco/aeco-3d-viewer](https://github.com/awesome-aeco/aeco-3d-viewer)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
