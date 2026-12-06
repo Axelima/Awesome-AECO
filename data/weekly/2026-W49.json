@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W49",
- "generated_at": "2026-12-06T11:36:48Z",
+ "generated_at": "2026-12-06T11:38:03Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -55,6 +55,12 @@
    "name": "AEC Pilot",
    "category": "AI & Automation for AECO",
    "stars": 3,
+   "archived": false
+  },
+  "aeco-3d-viewer": {
+   "name": "aeco-3d-viewer",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 0,
    "archived": false
   },
   "aequilibrae": {
