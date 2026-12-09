@@ -1238,6 +1238,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Floor-plan geometry and simulation results for about 45,000 apartments in 3,100 Swiss buildings. Licensed CC BY 4.0.
   *Website: [zenodo.org](https://zenodo.org/records/7788422)*
 
+- **Mint Free 3D Models**
+  Open catalog of 8,500+ static textured GLB 3D models (furniture, interiors, props across 38 categories) downloadable without signup, plus a public JSON catalog feed. Licensed CC0 1.0.
+  *Website: [mint.gg/free-3d-models](https://mint.gg/free-3d-models) · GitHub: [mintdotgg/free-3d-models](https://github.com/mintdotgg/free-3d-models)*
+
 ## FAQ
 
 ### What is AECO?
