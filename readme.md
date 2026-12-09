@@ -322,6 +322,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source 2D architectural floor plan editor that runs in the browser, with DXF import, automatic room detection and a live 3D cutaway view. Exports to-scale vector PDF drawings, layered DXF R12 files, OBJ meshes and material takeoff schedules.
   *Website: [truedraftcad.com](https://www.truedraftcad.com/) · GitHub: [truedraftcad/truedraft-cad](https://github.com/truedraftcad/truedraft-cad)*
 
+- **DWG Plotter**
+  Free, open-source in-browser DWG and DXF viewer that plots layouts to vector PDF at their real sheet size, using LibreDWG compiled to WebAssembly so drawings are never uploaded.
+  *Website: [dwgplotter.com](https://dwgplotter.com/) · GitHub: [Anderton722/dwgplotter](https://github.com/Anderton722/dwgplotter)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
